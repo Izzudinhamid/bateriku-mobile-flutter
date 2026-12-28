@@ -1,0 +1,172 @@
+name: bateriku_ui
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: 2.6.0
+  material_ui: ^1.1.0
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^6.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  assets:
+    - assets/icons/home_notification_tyre.svg
+    - assets/icons/garage_edit.svg
+    - assets/illustrations/home_woksop_logo.png
+    - assets/illustrations/home_bhero_wordmark.svg
+    - assets/illustrations/home_bhero_mark_background.svg
+    - assets/illustrations/home_bhero_mark_foreground.svg
+    - assets/illustrations/home_garage_reference.png
+    - assets/illustrations/garage_s70_photo.png
+    - assets/illustrations/garage_emas_photo.png
+    - assets/illustrations/garage_s70_hero.png
+    - assets/illustrations/home_tng_top_up.png
+    - assets/illustrations/home_insurance.png
+    - assets/illustrations/home_parking.png
+    - assets/illustrations/home_unknown_problem.png
+    - assets/illustrations/home_aircond_not_cool.png
+    - assets/illustrations/home_leaking_problem.png
+    - assets/illustrations/home_engine_light_on.png
+    - assets/illustrations/home_aircond_service.png
+    - assets/illustrations/home_periodical_service.png
+    - assets/illustrations/home_car_locksmith.png
+    - assets/illustrations/home_towing.png
+    - assets/illustrations/home_tyre_assistance.png
+    - assets/illustrations/home_fuel_top_up.png
+    - assets/illustrations/home_jumpstart.png
+    - assets/illustrations/home_battery_purchase.png
+    - assets/illustrations/onboarding_first_art.png
+    - assets/illustrations/onboarding_second_glow.png
+    - assets/illustrations/onboarding_second_art.png
+    - assets/illustrations/onboarding_third_glow.png
+    - assets/illustrations/onboarding_third_art.png
+    - assets/illustrations/onboarding_welcome_hero.png
+    - assets/icons/onboarding_thumb.svg
+    - assets/icons/onboarding_calendar.svg
+    - assets/icons/onboarding_car.svg
+    - assets/icons/malaysia_flag.svg
+    - assets/icons/feedback_empty_orders_mark.svg
+    - assets/icons/feedback_no_results_mark.svg
+    - assets/icons/feedback_error_mark.svg
+    - assets/icons/progress_check_mark.svg
+    - assets/widget_gallery/ui09_amaron.png
+    - assets/widget_gallery/ui09_century.png
+    - assets/widget_gallery/ui09_astra.png
+    - assets/icons/header_back.svg
+    - assets/icons/header_cart.svg
+    - assets/icons/header_notification.svg
+    - assets/icons/header_location.svg
+    - assets/icons/header_location_chevron.svg
+    - assets/icons/nav_home.svg
+    - assets/icons/nav_marketplace.svg
+    - assets/icons/nav_vehicle.svg
+    - assets/icons/nav_account.svg
+    - assets/icons/settings_vehicle.svg
+    - assets/icons/settings_chevron.svg
+    - assets/icons/checkbox_selected_mark.svg
+    - assets/icons/close.svg
+    - assets/icons/chevron_down.svg
+    - assets/icons/add.svg
+    - assets/icons/minus.svg
+    - assets/icons/search.svg
+    - assets/icons/check.svg
+    - assets/icons/info.svg
+    - assets/icons/check_circle.svg
+    - assets/icons/help.svg
+    - assets/icons/car.svg
+    - assets/icons/battery.svg
+    - assets/icons/wrench.svg
+    - assets/icons/location.svg
+    - assets/icons/clock.svg
+    - assets/icons/shop.svg
+    - assets/icons/calendar.svg
+    - assets/icons/rewards.svg
+    - assets/icons/file.svg
+    - assets/icons/take_photo.svg
+    - assets/illustrations/success.svg
+    - assets/illustrations/failed.svg
+    - assets/illustrations/empty_orders.svg
+    - assets/illustrations/no_results.svg
+    - assets/illustrations/offline.svg
+    - assets/illustrations/warning.svg
+    - assets/illustrations/processing.svg
+    - assets/illustrations/protected.svg
+    - assets/logos/bateriku_mark_primary_200.svg
+    - assets/logos/bateriku_wordmark_green_light_32.svg
+    - assets/logos/bateriku_wordmark_green_dark_40.svg
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/to/resolution-aware-images
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/to/asset-from-package
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package
