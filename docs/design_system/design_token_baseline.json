@@ -1,0 +1,1460 @@
+{
+  "schemaVersion": 1,
+  "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+  "aliases": {
+    "semantic.color.borderControl": {
+      "Default": {
+        "ref": "primitives.color.hex687073",
+        "mode": "Default",
+        "variableId": "VariableID:243:1936"
+      }
+    },
+    "semantic.color.borderFocus": {
+      "Default": {
+        "ref": "primitives.color.hex436500",
+        "mode": "Default",
+        "variableId": "VariableID:247:2294"
+      }
+    },
+    "semantic.color.brandPrimary": {
+      "Light": {
+        "ref": "primitives.color.green500",
+        "mode": "Light",
+        "variableId": "VariableID:f5d702e7eac1ef49d5b95b7b4e4ff4b88e40a46c/64:280"
+      },
+      "Dark": {
+        "ref": "primitives.color.green500",
+        "mode": "Dark",
+        "variableId": "VariableID:f5d702e7eac1ef49d5b95b7b4e4ff4b88e40a46c/64:280"
+      }
+    },
+    "semantic.color.neutral600": {
+      "Light": {
+        "ref": "primitives.color.slate600",
+        "mode": "Light",
+        "variableId": "VariableID:1602777595fb7595014ada093f967a5b5f99ca73/65:19"
+      },
+      "Dark": {
+        "ref": "primitives.color.slate600",
+        "mode": "Dark",
+        "variableId": "VariableID:1602777595fb7595014ada093f967a5b5f99ca73/65:19"
+      }
+    },
+    "semantic.color.statusErrorSurface": {
+      "Light": {
+        "ref": "primitives.color.error100",
+        "mode": "Light",
+        "variableId": "VariableID:c6d7d3ca3fabcf478e0700bc9791adc34b0dc050/65:64"
+      },
+      "Dark": {
+        "ref": "primitives.color.error950",
+        "mode": "Dark",
+        "variableId": "VariableID:0058ed48dacc8bf5263ae14fc2838962cbfd1198/65:69"
+      }
+    },
+    "semantic.color.statusErrorText": {
+      "Light": {
+        "ref": "primitives.color.error700",
+        "mode": "Light",
+        "variableId": "VariableID:2bf8c94b86a3686a4e34168cfca7ab7a45262258/65:54"
+      },
+      "Dark": {
+        "ref": "primitives.color.error300",
+        "mode": "Dark",
+        "variableId": "VariableID:151c0cb8647388327c7b46b5683a8f745aa1d9cf/65:59"
+      }
+    },
+    "semantic.color.statusInfoSurface": {
+      "Light": {
+        "ref": "primitives.color.info100",
+        "mode": "Light",
+        "variableId": "VariableID:a81d1ee1e8978fab222c7a353a38d36c3f146937/65:84"
+      },
+      "Dark": {
+        "ref": "primitives.color.info950",
+        "mode": "Dark",
+        "variableId": "VariableID:8d30d3a96a8919904681fb4883e5e934f33c30f9/65:89"
+      }
+    },
+    "semantic.color.statusInfoText": {
+      "Light": {
+        "ref": "primitives.color.info700",
+        "mode": "Light",
+        "variableId": "VariableID:32077e93a111ac5e8c50c488997f3fdaa1152ab8/65:74"
+      },
+      "Dark": {
+        "ref": "primitives.color.info300",
+        "mode": "Dark",
+        "variableId": "VariableID:79f946a2c55c92e7ab2cea805d83de869df1c7da/65:79"
+      }
+    },
+    "semantic.color.statusSuccessSurface": {
+      "Light": {
+        "ref": "primitives.color.green50",
+        "mode": "Light",
+        "variableId": "VariableID:28c58625bc243b8de0096d95924fe06e64d31274/64:281"
+      },
+      "Dark": {
+        "ref": "primitives.color.green950",
+        "mode": "Dark",
+        "variableId": "VariableID:ba40744d4129dadd1389d5befab028e7f444d35e/64:309"
+      }
+    },
+    "semantic.color.statusSuccessText": {
+      "Light": {
+        "ref": "primitives.color.green800",
+        "mode": "Light",
+        "variableId": "VariableID:4477be6d2347f8e6c07615b9c29ec543b3421fb8/64:308"
+      },
+      "Dark": {
+        "ref": "primitives.color.green300",
+        "mode": "Dark",
+        "variableId": "VariableID:1c9412a08f56a2a8df68620fde61dff2137d39ec/64:304"
+      }
+    },
+    "semantic.color.statusWarningSurface": {
+      "Light": {
+        "ref": "primitives.color.warning100",
+        "mode": "Light",
+        "variableId": "VariableID:d0836cc0799f912b95246874f39f93fd3d318d50/65:44"
+      },
+      "Dark": {
+        "ref": "primitives.color.warning950",
+        "mode": "Dark",
+        "variableId": "VariableID:5c6d5e6f7909ca2d5da60ff0eb620c5f98382cb6/65:49"
+      }
+    },
+    "semantic.color.statusWarningText": {
+      "Light": {
+        "ref": "primitives.color.warning700",
+        "mode": "Light",
+        "variableId": "VariableID:ab0d54f2671cf4ed232f93ea313245f164f5c5da/65:34"
+      },
+      "Dark": {
+        "ref": "primitives.color.warning300",
+        "mode": "Dark",
+        "variableId": "VariableID:5b26615b0a87d1e6304e2070d1eb92dfcd00ca86/65:39"
+      }
+    },
+    "semantic.color.surfaceAssistance": {
+      "Default": {
+        "ref": "primitives.color.hex23292b",
+        "mode": "Default",
+        "variableId": "VariableID:243:1940"
+      }
+    },
+    "semantic.color.surfaceBase": {
+      "Light": {
+        "ref": "primitives.color.white",
+        "mode": "Light",
+        "variableId": "VariableID:6a5c2951c93ab4ec9a0a016d254200aa8f50a862/64:282"
+      },
+      "Dark": {
+        "ref": "primitives.color.nearBlack",
+        "mode": "Dark",
+        "variableId": "VariableID:c843a7811c461540d73b1a1542ba9a45e5a87d29/64:284"
+      }
+    },
+    "semantic.color.surfaceCanvas": {
+      "Default": {
+        "ref": "primitives.color.hexf5f6f5",
+        "mode": "Default",
+        "variableId": "VariableID:243:1938"
+      }
+    },
+    "semantic.color.surfaceSoft": {
+      "Default": {
+        "ref": "primitives.color.hexeff2ee",
+        "mode": "Default",
+        "variableId": "VariableID:243:1942"
+      }
+    },
+    "semantic.color.textMuted": {
+      "Light": {
+        "ref": "primitives.color.muted",
+        "mode": "Light",
+        "variableId": "VariableID:8378901e4556fa7a808088f53ff067bed007c615/64:286"
+      },
+      "Dark": {
+        "ref": "primitives.color.slate300",
+        "mode": "Dark",
+        "variableId": "VariableID:b9403a09614774815beaec7e018c217a5236bee0/65:9"
+      }
+    },
+    "semantic.color.textOnBrand": {
+      "Light": {
+        "ref": "primitives.color.nearBlack",
+        "mode": "Light",
+        "variableId": "VariableID:c843a7811c461540d73b1a1542ba9a45e5a87d29/64:284"
+      },
+      "Dark": {
+        "ref": "primitives.color.nearBlack",
+        "mode": "Dark",
+        "variableId": "VariableID:c843a7811c461540d73b1a1542ba9a45e5a87d29/64:284"
+      }
+    },
+    "semantic.color.textOnPressed": {
+      "Default": {
+        "ref": "primitives.color.hex000000",
+        "mode": "Default",
+        "variableId": "VariableID:250:2685"
+      }
+    },
+    "semantic.color.textSecondary": {
+      "Default": {
+        "ref": "primitives.color.hex687073",
+        "mode": "Default",
+        "variableId": "VariableID:243:1936"
+      }
+    },
+    "semantic.spacing.space32": {
+      "Default": {
+        "ref": "primitives.dimension.size32",
+        "mode": "Default",
+        "variableId": "VariableID:243:1948"
+      }
+    },
+    "semantic.spacing.space4": {
+      "Default": {
+        "ref": "primitives.dimension.size4",
+        "mode": "Default",
+        "variableId": "VariableID:243:1944"
+      }
+    },
+    "semantic.spacing.space6": {
+      "Default": {
+        "ref": "primitives.dimension.size6",
+        "mode": "Default",
+        "variableId": "VariableID:243:1946"
+      }
+    },
+    "components.tokens.bannerGap10": {
+      "DK Theme": {
+        "ref": "primitives.dimension.importedMeasurement10",
+        "mode": "Mode 1",
+        "variableId": "VariableID:272f626688b0fc8f0ae7818f9bd7defe8e2decba/78:419"
+      },
+      "TER Theme": {
+        "ref": "primitives.dimension.importedMeasurement10",
+        "mode": "Mode 1",
+        "variableId": "VariableID:272f626688b0fc8f0ae7818f9bd7defe8e2decba/78:419"
+      }
+    },
+    "components.tokens.bannerGap12": {
+      "DK Theme": {
+        "ref": "primitives.dimension.importedMeasurement12",
+        "mode": "Mode 1",
+        "variableId": "VariableID:7c21d37575b13d8f6f32ad92c96373984b2461e4/78:420"
+      },
+      "TER Theme": {
+        "ref": "primitives.dimension.importedMeasurement12",
+        "mode": "Mode 1",
+        "variableId": "VariableID:7c21d37575b13d8f6f32ad92c96373984b2461e4/78:420"
+      }
+    },
+    "components.tokens.bannerGap2": {
+      "DK Theme": {
+        "ref": "primitives.dimension.importedMeasurement2",
+        "mode": "Mode 1",
+        "variableId": "VariableID:691adba3d857971ca38739200e40f9684fe97bea/78:415"
+      },
+      "TER Theme": {
+        "ref": "primitives.dimension.importedMeasurement2",
+        "mode": "Mode 1",
+        "variableId": "VariableID:691adba3d857971ca38739200e40f9684fe97bea/78:415"
+      }
+    },
+    "components.tokens.bannerGap4": {
+      "DK Theme": {
+        "ref": "primitives.dimension.importedMeasurement4",
+        "mode": "Mode 1",
+        "variableId": "VariableID:09b7c87a65ae4c5798cd9e0221994c1c7f3990a4/78:416"
+      },
+      "TER Theme": {
+        "ref": "primitives.dimension.importedMeasurement4",
+        "mode": "Mode 1",
+        "variableId": "VariableID:09b7c87a65ae4c5798cd9e0221994c1c7f3990a4/78:416"
+      }
+    },
+    "components.tokens.bannerGap6": {
+      "DK Theme": {
+        "ref": "primitives.dimension.importedMeasurement6",
+        "mode": "Mode 1",
+        "variableId": "VariableID:5c49eb06b37544ef450cb684f8c57f9c5bcf6a49/78:417"
+      },
+      "TER Theme": {
+        "ref": "primitives.dimension.importedMeasurement6",
+        "mode": "Mode 1",
+        "variableId": "VariableID:5c49eb06b37544ef450cb684f8c57f9c5bcf6a49/78:417"
+      }
+    },
+    "components.tokens.bannerRadius10": {
+      "DK Theme": {
+        "ref": "primitives.dimension.importedMeasurement10",
+        "mode": "Mode 1",
+        "variableId": "VariableID:272f626688b0fc8f0ae7818f9bd7defe8e2decba/78:419"
+      },
+      "TER Theme": {
+        "ref": "primitives.dimension.importedMeasurement10",
+        "mode": "Mode 1",
+        "variableId": "VariableID:272f626688b0fc8f0ae7818f9bd7defe8e2decba/78:419"
+      }
+    },
+    "components.tokens.bannerSemanticNegativeStrong": {
+      "DK Theme": {
+        "ref": "primitives.color.importedColorSolidRed11",
+        "mode": "Mode 1",
+        "variableId": "VariableID:65a5cb11edbfb8f4777c9abda5b008d014db9164/525:209"
+      },
+      "TER Theme": {
+        "ref": "primitives.color.importedColorSolidRed11",
+        "mode": "Mode 1",
+        "variableId": "VariableID:65a5cb11edbfb8f4777c9abda5b008d014db9164/525:209"
+      }
+    },
+    "components.tokens.buttonPrimaryDisabled": {
+      "Light": {
+        "ref": "primitives.color.green100",
+        "mode": "Light",
+        "variableId": "VariableID:f6152e036eda8772e8322c55b607b138a520a23a/64:302"
+      },
+      "Dark": {
+        "ref": "primitives.color.slate700",
+        "mode": "Dark",
+        "variableId": "VariableID:17bdc30de7ae0268c90a8f5c93c0b0c96ab1a332/65:24"
+      }
+    },
+    "components.tokens.buttonPrimaryPressed": {
+      "Light": {
+        "ref": "primitives.color.green700",
+        "mode": "Light",
+        "variableId": "VariableID:73895a787ff4c6488b0f2354afa213dd1a916e91/64:307"
+      },
+      "Dark": {
+        "ref": "primitives.color.green300",
+        "mode": "Dark",
+        "variableId": "VariableID:1c9412a08f56a2a8df68620fde61dff2137d39ec/64:304"
+      }
+    }
+  },
+  "variants": {
+    "appHeader": {
+      "130:9048": {
+        "name": "Bateriku / Header / App header",
+        "properties": {}
+      },
+      "130:9274": {
+        "name": "Layout=Title",
+        "properties": {
+          "Layout": "Title"
+        }
+      },
+      "130:9896": {
+        "name": "Layout=Side-title",
+        "properties": {
+          "Layout": "Side-title"
+        }
+      },
+      "130:9275": {
+        "name": "Layout=Empty",
+        "properties": {
+          "Layout": "Empty"
+        }
+      },
+      "130:9747": {
+        "name": "Layout=Location",
+        "properties": {
+          "Layout": "Location"
+        }
+      },
+      "130:9036": {
+        "name": "Action=Back, State=Default",
+        "properties": {
+          "Action": "Back",
+          "State": "Default"
+        }
+      },
+      "130:9035": {
+        "name": "Action=Close, State=Default",
+        "properties": {
+          "Action": "Close",
+          "State": "Default"
+        }
+      },
+      "130:9214": {
+        "name": "Action=Empty, State=Default",
+        "properties": {
+          "Action": "Empty",
+          "State": "Default"
+        }
+      },
+      "256:2527": {
+        "name": "Action=Back, State=Pressed",
+        "properties": {
+          "Action": "Back",
+          "State": "Pressed"
+        }
+      },
+      "256:2530": {
+        "name": "Action=Back, State=Focused",
+        "properties": {
+          "Action": "Back",
+          "State": "Focused"
+        }
+      },
+      "256:2533": {
+        "name": "Action=Back, State=Disabled",
+        "properties": {
+          "Action": "Back",
+          "State": "Disabled"
+        }
+      },
+      "256:2536": {
+        "name": "Action=Close, State=Pressed",
+        "properties": {
+          "Action": "Close",
+          "State": "Pressed"
+        }
+      },
+      "256:2539": {
+        "name": "Action=Close, State=Focused",
+        "properties": {
+          "Action": "Close",
+          "State": "Focused"
+        }
+      },
+      "256:2542": {
+        "name": "Action=Close, State=Disabled",
+        "properties": {
+          "Action": "Close",
+          "State": "Disabled"
+        }
+      },
+      "130:9037": {
+        "name": "Action=Cart, State=Default",
+        "properties": {
+          "Action": "Cart",
+          "State": "Default"
+        }
+      },
+      "130:9034": {
+        "name": "Action=Notification, State=Default",
+        "properties": {
+          "Action": "Notification",
+          "State": "Default"
+        }
+      },
+      "466:18590": {
+        "name": "Action=Alert, State=Default",
+        "properties": {
+          "Action": "Alert",
+          "State": "Default"
+        }
+      },
+      "130:9132": {
+        "name": "Action=Empty, State=Default",
+        "properties": {
+          "Action": "Empty",
+          "State": "Default"
+        }
+      },
+      "256:2547": {
+        "name": "Action=Cart, State=Pressed",
+        "properties": {
+          "Action": "Cart",
+          "State": "Pressed"
+        }
+      },
+      "256:2550": {
+        "name": "Action=Cart, State=Focused",
+        "properties": {
+          "Action": "Cart",
+          "State": "Focused"
+        }
+      },
+      "256:2553": {
+        "name": "Action=Cart, State=Disabled",
+        "properties": {
+          "Action": "Cart",
+          "State": "Disabled"
+        }
+      },
+      "256:2556": {
+        "name": "Action=Notification, State=Pressed",
+        "properties": {
+          "Action": "Notification",
+          "State": "Pressed"
+        }
+      },
+      "256:2559": {
+        "name": "Action=Notification, State=Focused",
+        "properties": {
+          "Action": "Notification",
+          "State": "Focused"
+        }
+      },
+      "256:2562": {
+        "name": "Action=Notification, State=Disabled",
+        "properties": {
+          "Action": "Notification",
+          "State": "Disabled"
+        }
+      }
+    },
+    "appointmentDay": {
+      "573:3644": {
+        "name": "Bateriku / Booking / Appointment day",
+        "properties": {}
+      },
+      "573:3647": {
+        "name": "Bateriku / Booking / Appointment day · Selected",
+        "properties": {}
+      }
+    },
+    "bottomNavigation": {
+      "14:22552": {
+        "name": "Selected=Home",
+        "properties": {
+          "Selected": "Home"
+        }
+      },
+      "155:10978": {
+        "name": "Selected=Empty",
+        "properties": {
+          "Selected": "Empty"
+        }
+      },
+      "14:22577": {
+        "name": "Selected=Marketplace",
+        "properties": {
+          "Selected": "Marketplace"
+        }
+      },
+      "14:22602": {
+        "name": "Selected=Vehicle",
+        "properties": {
+          "Selected": "Vehicle"
+        }
+      },
+      "14:22627": {
+        "name": "Selected=Account",
+        "properties": {
+          "Selected": "Account"
+        }
+      }
+    },
+    "bottomSheet": {
+      "159:366": {
+        "name": "State=Compact",
+        "properties": {
+          "State": "Compact"
+        }
+      },
+      "159:389": {
+        "name": "State=Medium",
+        "properties": {
+          "State": "Medium"
+        }
+      },
+      "159:412": {
+        "name": "State=Expanded",
+        "properties": {
+          "State": "Expanded"
+        }
+      }
+    },
+    "button": {
+      "193:15571": {
+        "name": "Variant=Primary, State=Default",
+        "properties": {
+          "Variant": "Primary",
+          "State": "Default"
+        }
+      },
+      "193:15572": {
+        "name": "Variant=Secondary, State=Default",
+        "properties": {
+          "Variant": "Secondary",
+          "State": "Default"
+        }
+      },
+      "193:15573": {
+        "name": "Variant=Ghost, State=Default",
+        "properties": {
+          "Variant": "Ghost",
+          "State": "Default"
+        }
+      },
+      "193:15577": {
+        "name": "Variant=Primary, State=Disabled",
+        "properties": {
+          "Variant": "Primary",
+          "State": "Disabled"
+        }
+      },
+      "197:1918": {
+        "name": "Variant=Tertiary, State=Default",
+        "properties": {
+          "Variant": "Tertiary",
+          "State": "Default"
+        }
+      },
+      "247:2316": {
+        "name": "Variant=Primary, State=Pressed",
+        "properties": {
+          "Variant": "Primary",
+          "State": "Pressed"
+        }
+      },
+      "247:2319": {
+        "name": "Variant=Primary, State=Focused",
+        "properties": {
+          "Variant": "Primary",
+          "State": "Focused"
+        }
+      },
+      "247:2322": {
+        "name": "Variant=Primary, State=Loading",
+        "properties": {
+          "Variant": "Primary",
+          "State": "Loading"
+        }
+      },
+      "247:2325": {
+        "name": "Variant=Secondary, State=Pressed",
+        "properties": {
+          "Variant": "Secondary",
+          "State": "Pressed"
+        }
+      },
+      "247:2328": {
+        "name": "Variant=Secondary, State=Focused",
+        "properties": {
+          "Variant": "Secondary",
+          "State": "Focused"
+        }
+      },
+      "247:2331": {
+        "name": "Variant=Secondary, State=Loading",
+        "properties": {
+          "Variant": "Secondary",
+          "State": "Loading"
+        }
+      },
+      "247:2334": {
+        "name": "Variant=Secondary, State=Disabled",
+        "properties": {
+          "Variant": "Secondary",
+          "State": "Disabled"
+        }
+      },
+      "247:2337": {
+        "name": "Variant=Ghost, State=Pressed",
+        "properties": {
+          "Variant": "Ghost",
+          "State": "Pressed"
+        }
+      },
+      "247:2342": {
+        "name": "Variant=Ghost, State=Focused",
+        "properties": {
+          "Variant": "Ghost",
+          "State": "Focused"
+        }
+      },
+      "247:2347": {
+        "name": "Variant=Ghost, State=Loading",
+        "properties": {
+          "Variant": "Ghost",
+          "State": "Loading"
+        }
+      },
+      "247:2352": {
+        "name": "Variant=Ghost, State=Disabled",
+        "properties": {
+          "Variant": "Ghost",
+          "State": "Disabled"
+        }
+      },
+      "247:2357": {
+        "name": "Variant=Tertiary, State=Pressed",
+        "properties": {
+          "Variant": "Tertiary",
+          "State": "Pressed"
+        }
+      },
+      "247:2362": {
+        "name": "Variant=Tertiary, State=Focused",
+        "properties": {
+          "Variant": "Tertiary",
+          "State": "Focused"
+        }
+      },
+      "247:2367": {
+        "name": "Variant=Tertiary, State=Loading",
+        "properties": {
+          "Variant": "Tertiary",
+          "State": "Loading"
+        }
+      },
+      "247:2372": {
+        "name": "Variant=Tertiary, State=Disabled",
+        "properties": {
+          "Variant": "Tertiary",
+          "State": "Disabled"
+        }
+      }
+    },
+    "checkbox": {
+      "120:7106": {
+        "name": "Checked=True, State=Default",
+        "properties": {
+          "Checked": "True",
+          "State": "Default"
+        }
+      },
+      "120:7105": {
+        "name": "Checked=False, State=Default",
+        "properties": {
+          "Checked": "False",
+          "State": "Default"
+        }
+      },
+      "249:2359": {
+        "name": "Checked=True, State=Disabled",
+        "properties": {
+          "Checked": "True",
+          "State": "Disabled"
+        }
+      },
+      "249:2361": {
+        "name": "Checked=False, State=Disabled",
+        "properties": {
+          "Checked": "False",
+          "State": "Disabled"
+        }
+      },
+      "266:2896": {
+        "name": "Checked=True, State=Focused",
+        "properties": {
+          "Checked": "True",
+          "State": "Focused"
+        }
+      },
+      "266:2898": {
+        "name": "Checked=False, State=Focused",
+        "properties": {
+          "Checked": "False",
+          "State": "Focused"
+        }
+      }
+    },
+    "compactProduct": {
+      "14:22761": {
+        "name": "Model=Amaron, State=Default",
+        "properties": {
+          "Model": "Amaron",
+          "State": "Default"
+        }
+      },
+      "14:22769": {
+        "name": "Model=Century, State=Default",
+        "properties": {
+          "Model": "Century",
+          "State": "Default"
+        }
+      },
+      "14:22779": {
+        "name": "Model=Astra, State=Default",
+        "properties": {
+          "Model": "Astra",
+          "State": "Default"
+        }
+      },
+      "14:22787": {
+        "name": "Model=Amaron HI-LIFE, State=Default",
+        "properties": {
+          "Model": "Amaron HI-LIFE",
+          "State": "Default"
+        }
+      },
+      "263:2839": {
+        "name": "Model=Amaron, State=Pressed",
+        "properties": {
+          "Model": "Amaron",
+          "State": "Pressed"
+        }
+      },
+      "263:2848": {
+        "name": "Model=Amaron, State=Focused",
+        "properties": {
+          "Model": "Amaron",
+          "State": "Focused"
+        }
+      },
+      "263:2857": {
+        "name": "Model=Amaron, State=Disabled",
+        "properties": {
+          "Model": "Amaron",
+          "State": "Disabled"
+        }
+      },
+      "263:2866": {
+        "name": "Model=Century, State=Pressed",
+        "properties": {
+          "Model": "Century",
+          "State": "Pressed"
+        }
+      },
+      "263:2873": {
+        "name": "Model=Century, State=Focused",
+        "properties": {
+          "Model": "Century",
+          "State": "Focused"
+        }
+      },
+      "263:2880": {
+        "name": "Model=Century, State=Disabled",
+        "properties": {
+          "Model": "Century",
+          "State": "Disabled"
+        }
+      },
+      "263:2887": {
+        "name": "Model=Astra, State=Pressed",
+        "properties": {
+          "Model": "Astra",
+          "State": "Pressed"
+        }
+      },
+      "263:2896": {
+        "name": "Model=Astra, State=Focused",
+        "properties": {
+          "Model": "Astra",
+          "State": "Focused"
+        }
+      },
+      "263:2905": {
+        "name": "Model=Astra, State=Disabled",
+        "properties": {
+          "Model": "Astra",
+          "State": "Disabled"
+        }
+      },
+      "263:2914": {
+        "name": "Model=Amaron HI-LIFE, State=Pressed",
+        "properties": {
+          "Model": "Amaron HI-LIFE",
+          "State": "Pressed"
+        }
+      },
+      "263:2921": {
+        "name": "Model=Amaron HI-LIFE, State=Focused",
+        "properties": {
+          "Model": "Amaron HI-LIFE",
+          "State": "Focused"
+        }
+      },
+      "263:2928": {
+        "name": "Model=Amaron HI-LIFE, State=Disabled",
+        "properties": {
+          "Model": "Amaron HI-LIFE",
+          "State": "Disabled"
+        }
+      }
+    },
+    "dropdownField": {
+      "154:364": {
+        "name": "State=Default",
+        "properties": {
+          "State": "Default"
+        }
+      },
+      "154:371": {
+        "name": "State=Expanded",
+        "properties": {
+          "State": "Expanded"
+        }
+      },
+      "154:389": {
+        "name": "State=Filled",
+        "properties": {
+          "State": "Filled"
+        }
+      },
+      "154:396": {
+        "name": "State=Disabled",
+        "properties": {
+          "State": "Disabled"
+        }
+      },
+      "248:2357": {
+        "name": "State=Focused",
+        "properties": {
+          "State": "Focused"
+        }
+      },
+      "248:2364": {
+        "name": "State=Error",
+        "properties": {
+          "State": "Error"
+        }
+      }
+    },
+    "feedbackBanner": {
+      "197:2618": {
+        "name": "Tone=Negative",
+        "properties": {
+          "Tone": "Negative"
+        }
+      },
+      "197:2617": {
+        "name": "Tone=Informative",
+        "properties": {
+          "Tone": "Informative"
+        }
+      },
+      "197:2616": {
+        "name": "Tone=Positive",
+        "properties": {
+          "Tone": "Positive"
+        }
+      }
+    },
+    "feedbackState": {
+      "14:22829": {
+        "name": "State=Empty orders",
+        "properties": {
+          "State": "Empty orders"
+        }
+      },
+      "14:22840": {
+        "name": "State=No results",
+        "properties": {
+          "State": "No results"
+        }
+      },
+      "14:22851": {
+        "name": "State=Error",
+        "properties": {
+          "State": "Error"
+        }
+      },
+      "14:22862": {
+        "name": "State=Success",
+        "properties": {
+          "State": "Success"
+        }
+      },
+      "14:22884": {
+        "name": "State=Loading",
+        "properties": {
+          "State": "Loading"
+        }
+      },
+      "14:22890": {
+        "name": "State=Disabled action",
+        "properties": {
+          "State": "Disabled action"
+        }
+      }
+    },
+    "notice": {
+      "333:2283": {
+        "name": "Kind=Info",
+        "properties": {
+          "Kind": "Info"
+        }
+      },
+      "333:2291": {
+        "name": "Kind=Warning",
+        "properties": {
+          "Kind": "Warning"
+        }
+      },
+      "333:2299": {
+        "name": "Kind=Error",
+        "properties": {
+          "Kind": "Error"
+        }
+      },
+      "333:2307": {
+        "name": "Kind=Success",
+        "properties": {
+          "Kind": "Success"
+        }
+      },
+      "333:2314": {
+        "name": "Kind=Neutral",
+        "properties": {
+          "Kind": "Neutral"
+        }
+      }
+    },
+    "optionRow": {
+      "333:2362": {
+        "name": "Selected=True, State=Default",
+        "properties": {
+          "Selected": "True",
+          "State": "Default"
+        }
+      },
+      "333:2369": {
+        "name": "Selected=True, State=Disabled",
+        "properties": {
+          "Selected": "True",
+          "State": "Disabled"
+        }
+      },
+      "333:2376": {
+        "name": "Selected=False, State=Default",
+        "properties": {
+          "Selected": "False",
+          "State": "Default"
+        }
+      },
+      "333:2382": {
+        "name": "Selected=False, State=Disabled",
+        "properties": {
+          "Selected": "False",
+          "State": "Disabled"
+        }
+      }
+    },
+    "orderCard": {
+      "14:23010": {
+        "name": "State=Default",
+        "properties": {
+          "State": "Default"
+        }
+      },
+      "263:2806": {
+        "name": "State=Pressed",
+        "properties": {
+          "State": "Pressed"
+        }
+      },
+      "263:2822": {
+        "name": "State=Focused",
+        "properties": {
+          "State": "Focused"
+        }
+      }
+    },
+    "serviceProgress": {
+      "14:23062": {
+        "name": "Bateriku / Service progress",
+        "properties": {}
+      }
+    },
+    "serviceTile": {
+      "14:22969": {
+        "name": "State=Default",
+        "properties": {
+          "State": "Default"
+        }
+      },
+      "263:2790": {
+        "name": "State=Pressed",
+        "properties": {
+          "State": "Pressed"
+        }
+      },
+      "263:2795": {
+        "name": "State=Focused",
+        "properties": {
+          "State": "Focused"
+        }
+      },
+      "263:2800": {
+        "name": "State=Disabled",
+        "properties": {
+          "State": "Disabled"
+        }
+      }
+    },
+    "settingsRow": {
+      "14:22984": {
+        "name": "Bateriku / Settings row",
+        "properties": {}
+      }
+    },
+    "shortcutRow": {
+      "844:2311": {
+        "name": "Bateriku / Navigation / Shortcut row",
+        "properties": {}
+      }
+    },
+    "stackedFooter": {
+      "1009:3549": {
+        "name": "Bateriku / Actions / Stacked footer",
+        "properties": {}
+      }
+    },
+    "statusBadge": {
+      "11:316": {
+        "name": "Kind=Success",
+        "properties": {
+          "Kind": "Success"
+        }
+      },
+      "11:319": {
+        "name": "Kind=Warning",
+        "properties": {
+          "Kind": "Warning"
+        }
+      },
+      "11:322": {
+        "name": "Kind=Error",
+        "properties": {
+          "Kind": "Error"
+        }
+      },
+      "11:325": {
+        "name": "Kind=Info",
+        "properties": {
+          "Kind": "Info"
+        }
+      }
+    },
+    "stepIndicator": {
+      "333:2442": {
+        "name": "Step=1",
+        "properties": {
+          "Step": "1"
+        }
+      },
+      "333:2450": {
+        "name": "Step=2",
+        "properties": {
+          "Step": "2"
+        }
+      },
+      "333:2458": {
+        "name": "Step=3",
+        "properties": {
+          "Step": "3"
+        }
+      },
+      "333:2466": {
+        "name": "Step=4",
+        "properties": {
+          "Step": "4"
+        }
+      },
+      "333:2474": {
+        "name": "Step=5",
+        "properties": {
+          "Step": "5"
+        }
+      }
+    },
+    "summaryRow": {
+      "333:2323": {
+        "name": "Kind=Default",
+        "properties": {
+          "Kind": "Default"
+        }
+      },
+      "333:2326": {
+        "name": "Kind=Discount",
+        "properties": {
+          "Kind": "Discount"
+        }
+      },
+      "333:2329": {
+        "name": "Kind=Total",
+        "properties": {
+          "Kind": "Total"
+        }
+      }
+    },
+    "switchControl": {
+      "14:22738": {
+        "name": "Checked=True, State=Default",
+        "properties": {
+          "Checked": "True",
+          "State": "Default"
+        }
+      },
+      "14:22741": {
+        "name": "Checked=False, State=Default",
+        "properties": {
+          "Checked": "False",
+          "State": "Default"
+        }
+      },
+      "14:22744": {
+        "name": "Checked=False, State=Disabled",
+        "properties": {
+          "Checked": "False",
+          "State": "Disabled"
+        }
+      },
+      "249:2375": {
+        "name": "Checked=True, State=Disabled",
+        "properties": {
+          "Checked": "True",
+          "State": "Disabled"
+        }
+      },
+      "266:2902": {
+        "name": "Checked=True, State=Focused",
+        "properties": {
+          "Checked": "True",
+          "State": "Focused"
+        }
+      },
+      "266:2905": {
+        "name": "Checked=False, State=Focused",
+        "properties": {
+          "Checked": "False",
+          "State": "Focused"
+        }
+      }
+    },
+    "tab": {
+      "14:22727": {
+        "name": "Selected=True, State=Default",
+        "properties": {
+          "Selected": "True",
+          "State": "Default"
+        }
+      },
+      "14:22730": {
+        "name": "Selected=False, State=Default",
+        "properties": {
+          "Selected": "False",
+          "State": "Default"
+        }
+      },
+      "256:2517": {
+        "name": "Selected=True, State=Focused",
+        "properties": {
+          "Selected": "True",
+          "State": "Focused"
+        }
+      },
+      "256:2519": {
+        "name": "Selected=True, State=Disabled",
+        "properties": {
+          "Selected": "True",
+          "State": "Disabled"
+        }
+      },
+      "256:2521": {
+        "name": "Selected=False, State=Focused",
+        "properties": {
+          "Selected": "False",
+          "State": "Focused"
+        }
+      },
+      "256:2523": {
+        "name": "Selected=False, State=Disabled",
+        "properties": {
+          "Selected": "False",
+          "State": "Disabled"
+        }
+      }
+    },
+    "textField": {
+      "11:329": {
+        "name": "State=Default",
+        "properties": {
+          "State": "Default"
+        }
+      },
+      "11:334": {
+        "name": "State=Focused",
+        "properties": {
+          "State": "Focused"
+        }
+      },
+      "11:339": {
+        "name": "State=Error",
+        "properties": {
+          "State": "Error"
+        }
+      },
+      "11:344": {
+        "name": "State=Disabled",
+        "properties": {
+          "State": "Disabled"
+        }
+      },
+      "248:2347": {
+        "name": "State=Filled",
+        "properties": {
+          "State": "Filled"
+        }
+      },
+      "248:2352": {
+        "name": "State=Read only",
+        "properties": {
+          "State": "Read only"
+        }
+      }
+    },
+    "textLink": {
+      "127:7466": {
+        "name": "Bateriku / Text link",
+        "properties": {}
+      }
+    },
+    "timelineStep": {
+      "333:2333": {
+        "name": "Status=Done",
+        "properties": {
+          "Status": "Done"
+        }
+      },
+      "333:2340": {
+        "name": "Status=Current",
+        "properties": {
+          "Status": "Current"
+        }
+      },
+      "333:2347": {
+        "name": "Status=Upcoming",
+        "properties": {
+          "Status": "Upcoming"
+        }
+      },
+      "333:2354": {
+        "name": "Status=Issue",
+        "properties": {
+          "Status": "Issue"
+        }
+      }
+    },
+    "timeSlot": {
+      "573:3650": {
+        "name": "Bateriku / Booking / Time slot",
+        "properties": {}
+      },
+      "573:3652": {
+        "name": "Bateriku / Booking / Time slot · Selected",
+        "properties": {}
+      }
+    }
+  },
+  "assets": {
+    "fonts": {
+      "inter": {
+        "nodeId": "528:3994"
+      }
+    },
+    "icons": {
+      "add": {
+        "nodeId": "163:424",
+        "componentKey": "5c9416675c6b6bcaf5bc28f670938751231cc8a3"
+      },
+      "battery": {
+        "nodeId": "163:487",
+        "componentKey": "29140763c7b294bf8083acc1ddf34aac008231a2"
+      },
+      "calendar": {
+        "nodeId": "163:560",
+        "componentKey": "ea6a62f6df3e0933dad04ee4282f20a02efa9c72"
+      },
+      "car": {
+        "nodeId": "163:482",
+        "componentKey": "db8053ba41c98e9d4473774a1d01f7fc3a285653"
+      },
+      "check": {
+        "nodeId": "163:457",
+        "componentKey": "485130cd3b3e02f79461d3e29c344cc57f666c3f"
+      },
+      "checkCircle": {
+        "nodeId": "197:2574",
+        "componentKey": "db5b3dbf080c3c793451c26c695310ad276090b0"
+      },
+      "chevronDown": {
+        "nodeId": "163:414",
+        "componentKey": "0b9e44bfe5a5ee9bd6bcd92bfbecb3d7098061a9"
+      },
+      "clock": {
+        "nodeId": "163:521",
+        "componentKey": "c0bac862d4a636a1c76a42773a2e01349ba9a015"
+      },
+      "close": {
+        "nodeId": "163:399",
+        "componentKey": "f6c899b1956ef4e2146e293fe0e3d75c60894e91"
+      },
+      "file": {
+        "nodeId": "170:408",
+        "componentKey": "829f18873a371fd7b04ad38e7c315e83a232bb87"
+      },
+      "help": {
+        "nodeId": "163:468",
+        "componentKey": "3985a4dc8c10f3f6d73353ab671ee7961f997caa"
+      },
+      "info": {
+        "nodeId": "163:462",
+        "componentKey": "0aeaf2dd09b17676af92e2afa1ae607ccda4426c"
+      },
+      "location": {
+        "nodeId": "163:505",
+        "componentKey": "5628e89b11c3622aed37b5e9eca486a55a7c83d8"
+      },
+      "minus": {
+        "nodeId": "163:429",
+        "componentKey": "70d7bd384a9d49fa11a07ce04412b6dd515da772"
+      },
+      "rewards": {
+        "nodeId": "163:601",
+        "componentKey": "22e6a797fc767cdec10e7922b2bae60acef6bcc1"
+      },
+      "search": {
+        "nodeId": "163:434",
+        "componentKey": "ab2b6cce55205a466b9638b76a8ed094707e6282"
+      },
+      "shop": {
+        "nodeId": "163:535",
+        "componentKey": "9c6c3694f4650ad089965f4a8d9b8eebe9b44add"
+      },
+      "takePhoto": {
+        "nodeId": "170:413",
+        "componentKey": "835ba186f7d8e9a0d070ab4179ba8cecb26d4ab2"
+      },
+      "wrench": {
+        "nodeId": "163:493",
+        "componentKey": "9c3e126d9d8f018db6c545bfb9bac333130bd1f2"
+      }
+    },
+    "illustrations": {
+      "emptyOrders": {
+        "nodeId": "163:654",
+        "componentKey": "baaaa5cab88dba7e079e2b4b2014c8e9795579dd"
+      },
+      "failed": {
+        "nodeId": "163:636",
+        "componentKey": "f7388255486a6630addae8bc45cdec64a7ad04fd"
+      },
+      "noResults": {
+        "nodeId": "163:668",
+        "componentKey": "70e66dc0e435265329baf699d393f69593e27e87"
+      },
+      "offline": {
+        "nodeId": "163:684",
+        "componentKey": "a2c6087c31273cf5736b0e061d4ff7074de5af8e"
+      },
+      "processing": {
+        "nodeId": "163:717",
+        "componentKey": "af2e7f94a5c73d1a8916da07e932760fb48596e2"
+      },
+      "protected": {
+        "nodeId": "163:734",
+        "componentKey": "4709d9793071252ec78af837aa51103d5929d6ab"
+      },
+      "success": {
+        "nodeId": "163:620",
+        "componentKey": "ebecd4c5ef7c17f70c654a0f695a98d4ae73d843"
+      },
+      "warning": {
+        "nodeId": "163:700",
+        "componentKey": "13532b6c1ae1ff85a2a9368bfe11c4e519fc490b"
+      }
+    }
+  }
+}

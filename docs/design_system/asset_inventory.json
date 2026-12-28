@@ -1,0 +1,3440 @@
+{
+  "schemaVersion": 1,
+  "catalogue": {
+    "source": {
+      "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+      "nodeId": "163:379",
+      "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=163-379",
+      "countNoteNodeId": "163:749"
+    },
+    "statedVectorCount": 48,
+    "verifiedFirstBatchCount": 27,
+    "reconciliation": "open",
+    "requirement": "DS-06"
+  },
+  "fontRecommendation": {
+    "figmaBinaryVersion": null,
+    "proposedVersion": "4.1",
+    "release": "https://github.com/rsms/inter/releases/tag/v4.1",
+    "archive": "Inter-4.1.zip",
+    "staticDirectory": "extras/ttf",
+    "license": "OFL-1.1",
+    "licenseSource": "https://raw.githubusercontent.com/rsms/inter/v4.1/LICENSE.txt",
+    "approval": "pending_design_match",
+    "variableAlternative": {
+      "upright": "InterVariable.ttf",
+      "italic": "InterVariable-Italic.ttf",
+      "weightAxis": {
+        "min": 100,
+        "max": 900
+      },
+      "opticalSizeAxis": {
+        "min": 14,
+        "max": 32
+      },
+      "figmaOpticalSizeSetting": "not_recorded"
+    }
+  },
+  "assets": [
+    {
+      "id": "icons.feedbackEmptyOrdersMark",
+      "name": "Empty orders symbol",
+      "category": "icon",
+      "batch": "ui09_feedback_progress_cards",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "14:22825",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=14-22825",
+        "width": 20.4648,
+        "height": 25.1352
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/feedback_empty_orders_mark.svg",
+        "flutterReference": "BaterikuAssets.feedbackEmptyOrdersMark",
+        "exportedFromNodeId": "14:22825",
+        "sizeBytes": 1014
+      },
+      "consumingWidgets": [
+        {
+          "widget": "BaterikuFeedbackState",
+          "figmaInstanceId": "14:22825"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.feedbackNoResultsMark",
+      "name": "No results symbol",
+      "category": "icon",
+      "batch": "ui09_feedback_progress_cards",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "14:22836",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=14-22836",
+        "width": 22.8002,
+        "height": 22.8002
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/feedback_no_results_mark.svg",
+        "flutterReference": "BaterikuAssets.feedbackNoResultsMark",
+        "exportedFromNodeId": "14:22836",
+        "sizeBytes": 546
+      },
+      "consumingWidgets": [
+        {
+          "widget": "BaterikuFeedbackState",
+          "figmaInstanceId": "14:22836"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.feedbackErrorMark",
+      "name": "Error symbol",
+      "category": "icon",
+      "batch": "ui09_feedback_progress_cards",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "14:22847",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=14-22847",
+        "width": 25.1352,
+        "height": 25.1352
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/feedback_error_mark.svg",
+        "flutterReference": "BaterikuAssets.feedbackErrorMark",
+        "exportedFromNodeId": "14:22847",
+        "sizeBytes": 742
+      },
+      "consumingWidgets": [
+        {
+          "widget": "BaterikuFeedbackState",
+          "figmaInstanceId": "14:22847"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.progressCheckMark",
+      "name": "Service Progress completion check",
+      "category": "icon",
+      "batch": "ui09_feedback_progress_cards",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "14:23037",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=14-23037",
+        "width": 11.1324,
+        "height": 8.58901
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/progress_check_mark.svg",
+        "flutterReference": "BaterikuAssets.progressCheckMark",
+        "exportedFromNodeId": "14:23037",
+        "sizeBytes": 316
+      },
+      "consumingWidgets": [
+        {
+          "widget": "BaterikuServiceProgress",
+          "figmaInstanceId": "14:23037"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "galleryImages.galleryAmaronPhoto",
+      "name": "Gallery battery specimen · Amaron",
+      "category": "galleryImage",
+      "batch": "ui09_feedback_progress_cards",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "14:22754",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=14-22754",
+        "width": 100,
+        "height": 100
+      },
+      "delivery": {
+        "format": "png",
+        "path": "assets/widget_gallery/ui09_amaron.png",
+        "flutterReference": "BaterikuAssets.galleryAmaronPhoto",
+        "exportedFromNodeId": "14:22754",
+        "sizeBytes": 12668
+      },
+      "consumingWidgets": [
+        {
+          "widget": "FeedbackProgressCardsGallery",
+          "figmaInstanceId": "14:22754"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "galleryImages.galleryCenturyPhoto",
+      "name": "Gallery battery specimen · Century",
+      "category": "galleryImage",
+      "batch": "ui09_feedback_progress_cards",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "14:22764",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=14-22764",
+        "width": 100,
+        "height": 100
+      },
+      "delivery": {
+        "format": "png",
+        "path": "assets/widget_gallery/ui09_century.png",
+        "flutterReference": "BaterikuAssets.galleryCenturyPhoto",
+        "exportedFromNodeId": "14:22764",
+        "sizeBytes": 13048
+      },
+      "consumingWidgets": [
+        {
+          "widget": "FeedbackProgressCardsGallery",
+          "figmaInstanceId": "14:22764"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "galleryImages.galleryAstraPhoto",
+      "name": "Gallery battery specimen · Astra source variant",
+      "category": "galleryImage",
+      "batch": "ui09_feedback_progress_cards",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "14:22772",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=14-22772",
+        "width": 100,
+        "height": 100
+      },
+      "delivery": {
+        "format": "png",
+        "path": "assets/widget_gallery/ui09_astra.png",
+        "flutterReference": "BaterikuAssets.galleryAstraPhoto",
+        "exportedFromNodeId": "14:22772",
+        "sizeBytes": 12950
+      },
+      "consumingWidgets": [
+        {
+          "widget": "FeedbackProgressCardsGallery",
+          "figmaInstanceId": "14:22772"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.close",
+      "name": "Bateriku / Icon / Close",
+      "category": "icon",
+      "batch": "shared_vectors_01",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "163:399",
+        "componentKey": "f6c899b1956ef4e2146e293fe0e3d75c60894e91",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=163-399",
+        "width": 24,
+        "height": 24
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/close.svg",
+        "flutterReference": "BaterikuAssets.closeIcon",
+        "exportedFromNodeId": "163:399",
+        "sizeBytes": 1413
+      },
+      "consumingWidgets": [
+        {
+          "widget": "BaterikuFeedbackBanner",
+          "figmaInstanceId": "197:2580",
+          "variants": [
+            "Tone=Negative",
+            "Tone=Informative",
+            "Tone=Positive"
+          ]
+        }
+      ],
+      "featureReferences": [
+        {
+          "page": "Home · My Garage",
+          "figmaInstanceId": "612:4825"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.chevronDown",
+      "name": "Bateriku / Icon / Chevron down",
+      "category": "icon",
+      "batch": "shared_vectors_01",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "163:414",
+        "componentKey": "0b9e44bfe5a5ee9bd6bcd92bfbecb3d7098061a9",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=163-414",
+        "width": 24,
+        "height": 24
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/chevron_down.svg",
+        "flutterReference": "BaterikuAssets.chevronDownIcon",
+        "exportedFromNodeId": "163:414",
+        "sizeBytes": 214
+      },
+      "consumingWidgets": [],
+      "featureReferences": [],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.add",
+      "name": "Bateriku / Icon / Add",
+      "category": "icon",
+      "batch": "shared_vectors_01",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "163:424",
+        "componentKey": "5c9416675c6b6bcaf5bc28f670938751231cc8a3",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=163-424",
+        "width": 24,
+        "height": 24
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/add.svg",
+        "flutterReference": "BaterikuAssets.addIcon",
+        "exportedFromNodeId": "163:424",
+        "sizeBytes": 215
+      },
+      "consumingWidgets": [],
+      "featureReferences": [
+        {
+          "page": "Home · My Garage",
+          "figmaInstanceId": "612:4400"
+        },
+        {
+          "page": "Home · Marketplace",
+          "figmaInstanceId": "333:2396"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.minus",
+      "name": "Bateriku / Icon / Minus",
+      "category": "icon",
+      "batch": "shared_vectors_01",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "163:429",
+        "componentKey": "70d7bd384a9d49fa11a07ce04412b6dd515da772",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=163-429",
+        "width": 24,
+        "height": 24
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/minus.svg",
+        "flutterReference": "BaterikuAssets.minusIcon",
+        "exportedFromNodeId": "163:429",
+        "sizeBytes": 207
+      },
+      "consumingWidgets": [],
+      "featureReferences": [
+        {
+          "page": "Home · Marketplace",
+          "figmaInstanceId": "333:2391"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.search",
+      "name": "Bateriku / Icon / Search",
+      "category": "icon",
+      "batch": "shared_vectors_01",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "163:434",
+        "componentKey": "ab2b6cce55205a466b9638b76a8ed094707e6282",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=163-434",
+        "width": 24,
+        "height": 24
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/search.svg",
+        "flutterReference": "BaterikuAssets.searchIcon",
+        "exportedFromNodeId": "163:434",
+        "sizeBytes": 430
+      },
+      "consumingWidgets": [],
+      "featureReferences": [
+        {
+          "page": "Home · My Garage",
+          "figmaInstanceId": "612:4240"
+        },
+        {
+          "page": "Home · Marketplace",
+          "figmaInstanceId": "333:2269"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.check",
+      "name": "Bateriku / Icon / Check",
+      "category": "icon",
+      "batch": "shared_vectors_01",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "163:457",
+        "componentKey": "485130cd3b3e02f79461d3e29c344cc57f666c3f",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=163-457",
+        "width": 24,
+        "height": 24
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/check.svg",
+        "flutterReference": "BaterikuAssets.checkIcon",
+        "exportedFromNodeId": "163:457",
+        "sizeBytes": 214
+      },
+      "consumingWidgets": [
+        {
+          "widget": "BaterikuNotice",
+          "figmaInstanceId": "333:2308",
+          "variants": [
+            "Kind=Success"
+          ]
+        }
+      ],
+      "featureReferences": [
+        {
+          "page": "Home · My Garage",
+          "figmaInstanceId": "612:4793"
+        },
+        {
+          "page": "Home · Marketplace",
+          "figmaInstanceId": "I337:3742;333:2308"
+        },
+        {
+          "page": "Roadside booking",
+          "figmaInstanceId": "I805:8155;333:2308"
+        },
+        {
+          "page": "Car Services",
+          "figmaInstanceId": "I931:2597;333:2308"
+        },
+        {
+          "page": "Rewards",
+          "figmaInstanceId": "I845:2379;333:2308"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.info",
+      "name": "Bateriku / Icon / Info",
+      "category": "icon",
+      "batch": "shared_vectors_01",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "163:462",
+        "componentKey": "0aeaf2dd09b17676af92e2afa1ae607ccda4426c",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=163-462",
+        "width": 24,
+        "height": 24
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/info.svg",
+        "flutterReference": "BaterikuAssets.infoIcon",
+        "exportedFromNodeId": "163:462",
+        "sizeBytes": 426
+      },
+      "consumingWidgets": [
+        {
+          "widget": "BaterikuFeedbackBanner",
+          "figmaInstanceId": "197:2534",
+          "variants": [
+            "Tone=Negative",
+            "Tone=Informative"
+          ]
+        },
+        {
+          "widget": "BaterikuNotice",
+          "figmaInstanceId": "333:2284",
+          "variants": [
+            "Kind=Info",
+            "Kind=Error",
+            "Kind=Neutral"
+          ]
+        }
+      ],
+      "featureReferences": [
+        {
+          "page": "Onboarding",
+          "figmaInstanceId": "I660:3011;197:2534"
+        },
+        {
+          "page": "Home · Main states",
+          "figmaInstanceId": "I751:4767;333:2284"
+        },
+        {
+          "page": "Home · My Garage",
+          "figmaInstanceId": "I977:2600;333:2284"
+        },
+        {
+          "page": "Home · Marketplace",
+          "figmaInstanceId": "I335:2728;333:2284"
+        },
+        {
+          "page": "Roadside booking",
+          "figmaInstanceId": "I1371:11763;333:2284"
+        },
+        {
+          "page": "Car Services",
+          "figmaInstanceId": "I741:3386;333:2284"
+        },
+        {
+          "page": "Rewards",
+          "figmaInstanceId": "I845:2316;333:2284"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.checkCircle",
+      "name": "Bateriku / Icon / Check circle",
+      "category": "icon",
+      "batch": "shared_vectors_01",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "197:2574",
+        "componentKey": "db5b3dbf080c3c793451c26c695310ad276090b0",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=197-2574",
+        "width": 24,
+        "height": 24
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/check_circle.svg",
+        "flutterReference": "BaterikuAssets.checkCircleIcon",
+        "exportedFromNodeId": "197:2574",
+        "sizeBytes": 435
+      },
+      "consumingWidgets": [
+        {
+          "widget": "BaterikuFeedbackBanner",
+          "figmaInstanceId": "197:2575",
+          "variants": [
+            "Tone=Positive"
+          ]
+        }
+      ],
+      "featureReferences": [
+        {
+          "page": "Onboarding",
+          "figmaInstanceId": "I660:3087;197:2575"
+        },
+        {
+          "page": "Home · Main states",
+          "figmaInstanceId": "856:6733"
+        },
+        {
+          "page": "Home · My Garage",
+          "figmaInstanceId": "1003:2416"
+        },
+        {
+          "page": "Home · Marketplace",
+          "figmaInstanceId": "931:3000"
+        },
+        {
+          "page": "Car Services",
+          "figmaInstanceId": "I1003:2685;844:2314"
+        },
+        {
+          "page": "Rewards",
+          "figmaInstanceId": "I860:3143;845:2472;844:2314"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.help",
+      "name": "Bateriku / Icon / Help",
+      "category": "icon",
+      "batch": "shared_vectors_01",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "163:468",
+        "componentKey": "3985a4dc8c10f3f6d73353ab671ee7961f997caa",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=163-468",
+        "width": 24,
+        "height": 24
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/help.svg",
+        "flutterReference": "BaterikuAssets.helpIcon",
+        "exportedFromNodeId": "163:468",
+        "sizeBytes": 654
+      },
+      "consumingWidgets": [
+        {
+          "widget": "BaterikuNotice",
+          "figmaInstanceId": "333:2292",
+          "variants": [
+            "Kind=Warning"
+          ]
+        }
+      ],
+      "featureReferences": [
+        {
+          "page": "Home · Main states",
+          "figmaInstanceId": "I751:5680;333:2292"
+        },
+        {
+          "page": "Home · My Garage",
+          "figmaInstanceId": "I977:2441;333:2292"
+        },
+        {
+          "page": "Home · Marketplace",
+          "figmaInstanceId": "I334:2946;333:2292"
+        },
+        {
+          "page": "Roadside booking",
+          "figmaInstanceId": "I697:6941;333:2292"
+        },
+        {
+          "page": "Car Services",
+          "figmaInstanceId": "I741:4115;333:2292"
+        },
+        {
+          "page": "Rewards",
+          "figmaInstanceId": "I845:2822;333:2292"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.car",
+      "name": "Bateriku / Icon / Car",
+      "category": "icon",
+      "batch": "shared_vectors_01",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "163:482",
+        "componentKey": "db8053ba41c98e9d4473774a1d01f7fc3a285653",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=163-482",
+        "width": 24,
+        "height": 24
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/car.svg",
+        "flutterReference": "BaterikuAssets.carIcon",
+        "exportedFromNodeId": "163:482",
+        "sizeBytes": 501
+      },
+      "consumingWidgets": [],
+      "featureReferences": [
+        {
+          "page": "Home · Main states",
+          "figmaInstanceId": "I856:6755;844:2314"
+        },
+        {
+          "page": "Home · Marketplace",
+          "figmaInstanceId": "333:2276"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.battery",
+      "name": "Bateriku / Icon / Battery",
+      "category": "icon",
+      "batch": "shared_vectors_01",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "163:487",
+        "componentKey": "29140763c7b294bf8083acc1ddf34aac008231a2",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=163-487",
+        "width": 24,
+        "height": 24
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/battery.svg",
+        "flutterReference": "BaterikuAssets.batteryIcon",
+        "exportedFromNodeId": "163:487",
+        "sizeBytes": 462
+      },
+      "consumingWidgets": [],
+      "featureReferences": [
+        {
+          "page": "Home · Main states",
+          "figmaInstanceId": "I932:2847;844:2314"
+        },
+        {
+          "page": "Home · My Garage",
+          "figmaInstanceId": "I977:2817;844:2314"
+        },
+        {
+          "page": "Home · Marketplace",
+          "figmaInstanceId": "333:2401"
+        },
+        {
+          "page": "Rewards",
+          "figmaInstanceId": "845:2305"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.wrench",
+      "name": "Bateriku / Icon / Wrench",
+      "category": "icon",
+      "batch": "shared_vectors_01",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "163:493",
+        "componentKey": "9c3e126d9d8f018db6c545bfb9bac333130bd1f2",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=163-493",
+        "width": 24,
+        "height": 24
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/wrench.svg",
+        "flutterReference": "BaterikuAssets.wrenchIcon",
+        "exportedFromNodeId": "163:493",
+        "sizeBytes": 1126
+      },
+      "consumingWidgets": [
+        {
+          "widget": "BaterikuServiceTile",
+          "figmaInstanceId": "274:3155",
+          "variants": [
+            "State=Default",
+            "State=Pressed",
+            "State=Focused",
+            "State=Disabled"
+          ]
+        }
+      ],
+      "featureReferences": [
+        {
+          "page": "Home · Marketplace",
+          "figmaInstanceId": "333:2415"
+        },
+        {
+          "page": "Rewards",
+          "figmaInstanceId": "845:2812"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.location",
+      "name": "Bateriku / Icon / Location",
+      "category": "icon",
+      "batch": "shared_vectors_01",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "163:505",
+        "componentKey": "5628e89b11c3622aed37b5e9eca486a55a7c83d8",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=163-505",
+        "width": 24,
+        "height": 24
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/location.svg",
+        "flutterReference": "BaterikuAssets.locationIcon",
+        "exportedFromNodeId": "163:505",
+        "sizeBytes": 623
+      },
+      "consumingWidgets": [],
+      "featureReferences": [
+        {
+          "page": "Home · Main states",
+          "figmaInstanceId": "275:1884"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.clock",
+      "name": "Bateriku / Icon / Clock",
+      "category": "icon",
+      "batch": "shared_vectors_01",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "163:521",
+        "componentKey": "c0bac862d4a636a1c76a42773a2e01349ba9a015",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=163-521",
+        "width": 24,
+        "height": 24
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/clock.svg",
+        "flutterReference": "BaterikuAssets.clockIcon",
+        "exportedFromNodeId": "163:521",
+        "sizeBytes": 422
+      },
+      "consumingWidgets": [],
+      "featureReferences": [
+        {
+          "page": "Home · Main states",
+          "figmaInstanceId": "I856:6766;844:2314"
+        },
+        {
+          "page": "Home · Marketplace",
+          "figmaInstanceId": "335:3338"
+        },
+        {
+          "page": "Car Services",
+          "figmaInstanceId": "I1003:2671;844:2314"
+        },
+        {
+          "page": "Rewards",
+          "figmaInstanceId": "I860:3143;845:2461;844:2314"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.shop",
+      "name": "Bateriku / Icon / Shop",
+      "category": "icon",
+      "batch": "shared_vectors_01",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "163:535",
+        "componentKey": "9c6c3694f4650ad089965f4a8d9b8eebe9b44add",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=163-535",
+        "width": 24,
+        "height": 24
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/shop.svg",
+        "flutterReference": "BaterikuAssets.shopIcon",
+        "exportedFromNodeId": "163:535",
+        "sizeBytes": 899
+      },
+      "consumingWidgets": [],
+      "featureReferences": [
+        {
+          "page": "Home · Main states",
+          "figmaInstanceId": "285:4324"
+        },
+        {
+          "page": "Home · Marketplace",
+          "figmaInstanceId": "I334:2978;333:2401"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.calendar",
+      "name": "Bateriku / Icon / Calendar",
+      "category": "icon",
+      "batch": "shared_vectors_01",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "163:560",
+        "componentKey": "ea6a62f6df3e0933dad04ee4282f20a02efa9c72",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=163-560",
+        "width": 24,
+        "height": 24
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/calendar.svg",
+        "flutterReference": "BaterikuAssets.calendarIcon",
+        "exportedFromNodeId": "163:560",
+        "sizeBytes": 466
+      },
+      "consumingWidgets": [],
+      "featureReferences": [
+        {
+          "page": "Home · My Garage",
+          "figmaInstanceId": "612:5191"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.rewards",
+      "name": "Bateriku / Icon / Rewards",
+      "category": "icon",
+      "batch": "shared_vectors_01",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "163:601",
+        "componentKey": "22e6a797fc767cdec10e7922b2bae60acef6bcc1",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=163-601",
+        "width": 24,
+        "height": 24
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/rewards.svg",
+        "flutterReference": "BaterikuAssets.rewardsIcon",
+        "exportedFromNodeId": "163:601",
+        "sizeBytes": 1185
+      },
+      "consumingWidgets": [
+        {
+          "widget": "BaterikuShortcutRow",
+          "figmaInstanceId": "844:2314",
+          "variants": [
+            "Bateriku / Navigation / Shortcut row"
+          ]
+        }
+      ],
+      "featureReferences": [
+        {
+          "page": "Home · Main states",
+          "figmaInstanceId": "I386:2377;856:6803"
+        },
+        {
+          "page": "Home · Marketplace",
+          "figmaInstanceId": "I415:14645;856:6803"
+        },
+        {
+          "page": "Car Services",
+          "figmaInstanceId": "I739:2648;856:6803"
+        },
+        {
+          "page": "Rewards",
+          "figmaInstanceId": "I845:2327;844:2280"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.file",
+      "name": "Bateriku / Icon / Upload image/file",
+      "category": "icon",
+      "batch": "shared_vectors_01",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "170:408",
+        "componentKey": "829f18873a371fd7b04ad38e7c315e83a232bb87",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=170-408",
+        "width": 24,
+        "height": 24
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/file.svg",
+        "flutterReference": "BaterikuAssets.fileIcon",
+        "exportedFromNodeId": "170:408",
+        "sizeBytes": 486
+      },
+      "consumingWidgets": [],
+      "featureReferences": [
+        {
+          "page": "Home · Marketplace",
+          "figmaInstanceId": "342:4782"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.takePhoto",
+      "name": "Bateriku / Icon / Take photo",
+      "category": "icon",
+      "batch": "shared_vectors_01",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "170:413",
+        "componentKey": "835ba186f7d8e9a0d070ab4179ba8cecb26d4ab2",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=170-413",
+        "width": 24,
+        "height": 24
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/take_photo.svg",
+        "flutterReference": "BaterikuAssets.takePhotoIcon",
+        "exportedFromNodeId": "170:413",
+        "sizeBytes": 759
+      },
+      "consumingWidgets": [],
+      "featureReferences": [
+        {
+          "page": "Home · Marketplace",
+          "figmaInstanceId": "342:4776"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "illustrations.success",
+      "name": "Bateriku / Illustration / Success",
+      "category": "illustration",
+      "batch": "shared_vectors_01",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "163:620",
+        "componentKey": "ebecd4c5ef7c17f70c654a0f695a98d4ae73d843",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=163-620",
+        "width": 120,
+        "height": 120
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/illustrations/success.svg",
+        "flutterReference": "BaterikuAssets.successIllustration",
+        "exportedFromNodeId": "163:620",
+        "sizeBytes": 1795
+      },
+      "consumingWidgets": [
+        {
+          "widget": "BaterikuBottomSheet",
+          "figmaInstanceId": "166:402",
+          "variants": [
+            "State=Compact",
+            "State=Medium",
+            "State=Expanded"
+          ]
+        },
+        {
+          "widget": "BaterikuFeedbackState",
+          "figmaInstanceId": "1171:31824",
+          "variants": [
+            "State=Success"
+          ]
+        },
+        {
+          "widget": "OnboardingSignedInScreen",
+          "figmaInstanceId": "667:2309",
+          "variants": [
+            "Account ready · Signed in"
+          ]
+        }
+      ],
+      "featureReferences": [
+        {
+          "page": "Onboarding",
+          "figmaInstanceId": "667:2309"
+        },
+        {
+          "page": "Home · Main states",
+          "figmaInstanceId": "1171:23588"
+        },
+        {
+          "page": "Home · My Garage",
+          "figmaInstanceId": "541:4153"
+        },
+        {
+          "page": "Home · Marketplace",
+          "figmaInstanceId": "336:3963"
+        },
+        {
+          "page": "Roadside booking",
+          "figmaInstanceId": "1171:15472"
+        },
+        {
+          "page": "Car Services",
+          "figmaInstanceId": "741:3964"
+        },
+        {
+          "page": "Rewards",
+          "figmaInstanceId": "845:2743"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "illustrations.failed",
+      "name": "Bateriku / Illustration / Failed",
+      "category": "illustration",
+      "batch": "shared_vectors_01",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "163:636",
+        "componentKey": "f7388255486a6630addae8bc45cdec64a7ad04fd",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=163-636",
+        "width": 120,
+        "height": 120
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/illustrations/failed.svg",
+        "flutterReference": "BaterikuAssets.failedIllustration",
+        "exportedFromNodeId": "163:636",
+        "sizeBytes": 2159
+      },
+      "consumingWidgets": [],
+      "featureReferences": [
+        {
+          "page": "Home · Marketplace",
+          "figmaInstanceId": "341:4361"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "illustrations.emptyOrders",
+      "name": "Bateriku / Illustration / Empty orders",
+      "category": "illustration",
+      "batch": "shared_vectors_01",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "163:654",
+        "componentKey": "baaaa5cab88dba7e079e2b4b2014c8e9795579dd",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=163-654",
+        "width": 120,
+        "height": 120
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/illustrations/empty_orders.svg",
+        "flutterReference": "BaterikuAssets.emptyOrdersIllustration",
+        "exportedFromNodeId": "163:654",
+        "sizeBytes": 1391
+      },
+      "consumingWidgets": [],
+      "featureReferences": [
+        {
+          "page": "Home · Main states",
+          "figmaInstanceId": "931:2559"
+        },
+        {
+          "page": "Home · My Garage",
+          "figmaInstanceId": "529:26831"
+        },
+        {
+          "page": "Home · Marketplace",
+          "figmaInstanceId": "335:3803"
+        },
+        {
+          "page": "Rewards",
+          "figmaInstanceId": "846:3222"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "illustrations.noResults",
+      "name": "Bateriku / Illustration / No results",
+      "category": "illustration",
+      "batch": "shared_vectors_01",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "163:668",
+        "componentKey": "70e66dc0e435265329baf699d393f69593e27e87",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=163-668",
+        "width": 120,
+        "height": 120
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/illustrations/no_results.svg",
+        "flutterReference": "BaterikuAssets.noResultsIllustration",
+        "exportedFromNodeId": "163:668",
+        "sizeBytes": 1671
+      },
+      "consumingWidgets": [],
+      "featureReferences": [],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "illustrations.offline",
+      "name": "Bateriku / Illustration / Offline",
+      "category": "illustration",
+      "batch": "shared_vectors_01",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "163:684",
+        "componentKey": "a2c6087c31273cf5736b0e061d4ff7074de5af8e",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=163-684",
+        "width": 120,
+        "height": 120
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/illustrations/offline.svg",
+        "flutterReference": "BaterikuAssets.offlineIllustration",
+        "exportedFromNodeId": "163:684",
+        "sizeBytes": 1786
+      },
+      "consumingWidgets": [],
+      "featureReferences": [
+        {
+          "page": "Home · Marketplace",
+          "figmaInstanceId": "341:4522"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "illustrations.warning",
+      "name": "Bateriku / Illustration / Warning",
+      "category": "illustration",
+      "batch": "shared_vectors_01",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "163:700",
+        "componentKey": "13532b6c1ae1ff85a2a9368bfe11c4e519fc490b",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=163-700",
+        "width": 120,
+        "height": 120
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/illustrations/warning.svg",
+        "flutterReference": "BaterikuAssets.warningIllustration",
+        "exportedFromNodeId": "163:700",
+        "sizeBytes": 1949
+      },
+      "consumingWidgets": [],
+      "featureReferences": [
+        {
+          "page": "Home · Marketplace",
+          "figmaInstanceId": "337:3684"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "illustrations.processing",
+      "name": "Bateriku / Illustration / Processing",
+      "category": "illustration",
+      "batch": "shared_vectors_01",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "163:717",
+        "componentKey": "af2e7f94a5c73d1a8916da07e932760fb48596e2",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=163-717",
+        "width": 120,
+        "height": 120
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/illustrations/processing.svg",
+        "flutterReference": "BaterikuAssets.processingIllustration",
+        "exportedFromNodeId": "163:717",
+        "sizeBytes": 1834
+      },
+      "consumingWidgets": [],
+      "featureReferences": [
+        {
+          "page": "Home · Marketplace",
+          "figmaInstanceId": "337:4094"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "illustrations.protected",
+      "name": "Bateriku / Illustration / Protected",
+      "category": "illustration",
+      "batch": "shared_vectors_01",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "163:734",
+        "componentKey": "4709d9793071252ec78af837aa51103d5929d6ab",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=163-734",
+        "width": 120,
+        "height": 120
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/illustrations/protected.svg",
+        "flutterReference": "BaterikuAssets.protectedIllustration",
+        "exportedFromNodeId": "163:734",
+        "sizeBytes": 1543
+      },
+      "consumingWidgets": [],
+      "featureReferences": [
+        {
+          "page": "Home · Main states",
+          "figmaInstanceId": "285:4137"
+        },
+        {
+          "page": "Home · Marketplace",
+          "figmaInstanceId": "340:4220"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "logos.baterikuMarkPrimary",
+      "name": "Logo_B_Bateriku",
+      "category": "logo",
+      "batch": "logo_candidates",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "514:23280",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=514-23280",
+        "masterNodeId": "514:23153",
+        "componentKey": "5481c83d70ecefebce229e4f7c59e3134fde88bc",
+        "componentSetKey": "0d929466aa1b88fd96f300ec5e08f2bdbe4bcc5a",
+        "variant": {
+          "Style": "Primary",
+          "Size": "200"
+        },
+        "width": 200,
+        "height": 200
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/logos/bateriku_mark_primary_200.svg",
+        "flutterReference": "BaterikuAssets.baterikuMarkPrimary",
+        "exportedFromNodeId": "514:23153",
+        "sizeBytes": 730
+      },
+      "consumingWidgets": [],
+      "featureReferences": [
+        {
+          "page": "Onboarding",
+          "figmaInstanceId": "514:23280"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "logos.baterikuWordmarkGreenLight",
+      "name": "Logo_Bateriku",
+      "category": "logo",
+      "batch": "logo_candidates",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "514:23282",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=514-23282",
+        "masterNodeId": "514:23100",
+        "componentKey": "7064d7a4d0bab34ad8966871c84f1be512380cd7",
+        "componentSetKey": "239a903a9f25d7d13fc244b131131444a5dbab7d",
+        "variant": {
+          "Type": "Default",
+          "Style": "Green + Light",
+          "Size": "32"
+        },
+        "width": 216,
+        "height": 32
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/logos/bateriku_wordmark_green_light_32.svg",
+        "flutterReference": "BaterikuAssets.baterikuWordmarkGreenLight",
+        "exportedFromNodeId": "514:23100",
+        "sizeBytes": 6265
+      },
+      "consumingWidgets": [],
+      "featureReferences": [
+        {
+          "page": "Onboarding",
+          "figmaInstanceId": "514:23282"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "logos.baterikuWordmarkGreenDark",
+      "name": "Logo_Bateriku",
+      "category": "logo",
+      "batch": "logo_candidates",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "667:2270",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=667-2270",
+        "masterNodeId": "517:1651",
+        "componentKey": "59624340683a9e428323900c96001b5cab393d95",
+        "componentSetKey": "239a903a9f25d7d13fc244b131131444a5dbab7d",
+        "variant": {
+          "Type": "Default",
+          "Style": "Green + Dark",
+          "Size": "40"
+        },
+        "width": 276,
+        "height": 40
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/logos/bateriku_wordmark_green_dark_40.svg",
+        "flutterReference": "BaterikuAssets.baterikuWordmarkGreenDark",
+        "exportedFromNodeId": "517:1651",
+        "sizeBytes": 6296
+      },
+      "consumingWidgets": [],
+      "featureReferences": [
+        {
+          "page": "Onboarding",
+          "figmaInstanceId": "667:2270"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.checkboxSelectedMark",
+      "name": "Bateriku / Checkbox · selected vector",
+      "category": "icon",
+      "batch": "ui06_component_artwork",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "120:7101",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=120-7101",
+        "width": 20,
+        "height": 20
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/checkbox_selected_mark.svg",
+        "flutterReference": "BaterikuAssets.checkboxSelectedMark",
+        "exportedFromNodeId": "120:7101",
+        "sizeBytes": 1408
+      },
+      "consumingWidgets": [
+        {
+          "widget": "BaterikuCheckbox"
+        },
+        {
+          "widget": "BaterikuDropdownField",
+          "figmaInstanceId": "154:380"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.headerBack",
+      "name": "Bateriku / UI-07 / Header Back",
+      "category": "icon",
+      "batch": "ui07_component_artwork",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "130:9018",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=130-9018",
+        "width": 24,
+        "height": 24
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/header_back.svg",
+        "flutterReference": "BaterikuAssets.headerBackIcon",
+        "exportedFromNodeId": "130:9018",
+        "sizeBytes": 237
+      },
+      "consumingWidgets": [
+        {
+          "widget": "BaterikuAppHeader"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.headerCart",
+      "name": "Bateriku / UI-07 / Header Cart",
+      "category": "icon",
+      "batch": "ui07_component_artwork",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "130:9006",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=130-9006",
+        "width": 24,
+        "height": 24
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/header_cart.svg",
+        "flutterReference": "BaterikuAssets.headerCartIcon",
+        "exportedFromNodeId": "130:9006",
+        "sizeBytes": 752
+      },
+      "consumingWidgets": [
+        {
+          "widget": "BaterikuAppHeader"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.headerNotification",
+      "name": "Bateriku / UI-07 / Header Notification",
+      "category": "icon",
+      "batch": "ui07_component_artwork",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "130:9001",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=130-9001",
+        "width": 22,
+        "height": 22
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/header_notification.svg",
+        "flutterReference": "BaterikuAssets.headerNotificationIcon",
+        "exportedFromNodeId": "130:9001",
+        "sizeBytes": 1072
+      },
+      "consumingWidgets": [
+        {
+          "widget": "BaterikuAppHeader"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.headerLocation",
+      "name": "Bateriku / UI-07 / Header Location",
+      "category": "icon",
+      "batch": "ui07_component_artwork",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "130:9748",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=130-9748",
+        "width": 20,
+        "height": 20
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/header_location.svg",
+        "flutterReference": "BaterikuAssets.headerLocationIcon",
+        "exportedFromNodeId": "130:9748",
+        "sizeBytes": 771
+      },
+      "consumingWidgets": [
+        {
+          "widget": "BaterikuAppHeader"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.headerLocationChevron",
+      "name": "Bateriku / UI-07 / Header Location Chevron",
+      "category": "icon",
+      "batch": "ui07_component_artwork",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "130:9754",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=130-9754",
+        "width": 14,
+        "height": 14
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/header_location_chevron.svg",
+        "flutterReference": "BaterikuAssets.headerLocationChevronIcon",
+        "exportedFromNodeId": "130:9754",
+        "sizeBytes": 201
+      },
+      "consumingWidgets": [
+        {
+          "widget": "BaterikuAppHeader"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.navHome",
+      "name": "Bateriku / UI-07 / Nav Home",
+      "category": "icon",
+      "batch": "ui07_component_artwork",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "14:22532",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=14-22532",
+        "width": 22,
+        "height": 22
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/nav_home.svg",
+        "flutterReference": "BaterikuAssets.navHomeIcon",
+        "exportedFromNodeId": "14:22532",
+        "sizeBytes": 925
+      },
+      "consumingWidgets": [
+        {
+          "widget": "BaterikuBottomNavigation"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.navMarketplace",
+      "name": "Bateriku / UI-07 / Nav Marketplace",
+      "category": "icon",
+      "batch": "ui07_component_artwork",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "14:22537",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=14-22537",
+        "width": 22,
+        "height": 22
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/nav_marketplace.svg",
+        "flutterReference": "BaterikuAssets.navMarketplaceIcon",
+        "exportedFromNodeId": "14:22537",
+        "sizeBytes": 933
+      },
+      "consumingWidgets": [
+        {
+          "widget": "BaterikuBottomNavigation"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.navVehicle",
+      "name": "Bateriku / UI-07 / Nav Vehicle",
+      "category": "icon",
+      "batch": "ui07_component_artwork",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "143:360",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=143-360",
+        "width": 22,
+        "height": 22
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/nav_vehicle.svg",
+        "flutterReference": "BaterikuAssets.navVehicleIcon",
+        "exportedFromNodeId": "143:360",
+        "sizeBytes": 656
+      },
+      "consumingWidgets": [
+        {
+          "widget": "BaterikuBottomNavigation"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.navAccount",
+      "name": "Bateriku / UI-07 / Nav Account",
+      "category": "icon",
+      "batch": "ui07_component_artwork",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "14:22547",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=14-22547",
+        "width": 22,
+        "height": 22
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/nav_account.svg",
+        "flutterReference": "BaterikuAssets.navAccountIcon",
+        "exportedFromNodeId": "14:22547",
+        "sizeBytes": 591
+      },
+      "consumingWidgets": [
+        {
+          "widget": "BaterikuBottomNavigation"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.settingsVehicle",
+      "name": "Bateriku / UI-07 / Settings Vehicle",
+      "category": "icon",
+      "batch": "ui07_component_artwork",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "14:22977",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=14-22977",
+        "width": 20,
+        "height": 20
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/settings_vehicle.svg",
+        "flutterReference": "BaterikuAssets.settingsVehicleIcon",
+        "exportedFromNodeId": "14:22977",
+        "sizeBytes": 833
+      },
+      "consumingWidgets": [
+        {
+          "widget": "BaterikuSettingsRow"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.settingsChevron",
+      "name": "Bateriku / UI-07 / Settings Chevron",
+      "category": "icon",
+      "batch": "ui07_component_artwork",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "14:22982",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=14-22982",
+        "width": 18,
+        "height": 18
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/settings_chevron.svg",
+        "flutterReference": "BaterikuAssets.settingsChevronIcon",
+        "exportedFromNodeId": "14:22982",
+        "sizeBytes": 202
+      },
+      "consumingWidgets": [
+        {
+          "widget": "BaterikuSettingsRow"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "fonts.inter.regular",
+      "name": "Inter Regular",
+      "category": "font",
+      "batch": "inter_static_proposal",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "528:3994",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=528-3994",
+        "representativeStyleId": "S:cefcffd0537f29889e98855c0a4a6a6183c2b1f7,",
+        "observedStyleCount": 14
+      },
+      "face": {
+        "family": "Inter",
+        "name": "Regular",
+        "weight": 400,
+        "style": "normal",
+        "figmaAxes": {
+          "wght": 400
+        },
+        "hasGeneratedDartStyles": true
+      },
+      "delivery": {
+        "format": "ttf",
+        "path": "assets/fonts/inter/Inter-Regular.ttf",
+        "flutterReference": "Inter"
+      },
+      "consumingWidgets": [],
+      "status": {
+        "verification": "figma_spec_verified",
+        "approval": "pending",
+        "export": "not_downloaded",
+        "implementation": "not_registered"
+      }
+    },
+    {
+      "id": "fonts.inter.medium",
+      "name": "Inter Medium",
+      "category": "font",
+      "batch": "inter_static_proposal",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "528:3994",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=528-3994",
+        "representativeStyleId": "S:2fe22cc869c8c50a0ed867b839777c438819f5ae,",
+        "observedStyleCount": 5
+      },
+      "face": {
+        "family": "Inter",
+        "name": "Medium",
+        "weight": 500,
+        "style": "normal",
+        "figmaAxes": {
+          "wght": 500
+        },
+        "hasGeneratedDartStyles": true
+      },
+      "delivery": {
+        "format": "ttf",
+        "path": "assets/fonts/inter/Inter-Medium.ttf",
+        "flutterReference": "Inter"
+      },
+      "consumingWidgets": [],
+      "status": {
+        "verification": "figma_spec_verified",
+        "approval": "pending",
+        "export": "not_downloaded",
+        "implementation": "not_registered"
+      }
+    },
+    {
+      "id": "fonts.inter.semiBold",
+      "name": "Inter Semi Bold",
+      "category": "font",
+      "batch": "inter_static_proposal",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "528:3994",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=528-3994",
+        "representativeStyleId": "S:88473ab48939664c7da17f794af59efd0a6bf2af,",
+        "observedStyleCount": 24
+      },
+      "face": {
+        "family": "Inter",
+        "name": "Semi Bold",
+        "weight": 600,
+        "style": "normal",
+        "figmaAxes": {
+          "wght": 600,
+          "slnt": 0
+        },
+        "hasGeneratedDartStyles": true
+      },
+      "delivery": {
+        "format": "ttf",
+        "path": "assets/fonts/inter/Inter-SemiBold.ttf",
+        "flutterReference": "Inter"
+      },
+      "consumingWidgets": [],
+      "status": {
+        "verification": "figma_spec_verified",
+        "approval": "pending",
+        "export": "not_downloaded",
+        "implementation": "not_registered"
+      }
+    },
+    {
+      "id": "fonts.inter.bold",
+      "name": "Inter Bold",
+      "category": "font",
+      "batch": "inter_static_proposal",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "528:3994",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=528-3994",
+        "representativeStyleId": "S:1a4e15267c7175d861fc73b27abd2499bee2e3d1,",
+        "observedStyleCount": 14
+      },
+      "face": {
+        "family": "Inter",
+        "name": "Bold",
+        "weight": 700,
+        "style": "normal",
+        "figmaAxes": {
+          "wght": 700
+        },
+        "hasGeneratedDartStyles": true
+      },
+      "delivery": {
+        "format": "ttf",
+        "path": "assets/fonts/inter/Inter-Bold.ttf",
+        "flutterReference": "Inter"
+      },
+      "consumingWidgets": [],
+      "status": {
+        "verification": "figma_spec_verified",
+        "approval": "pending",
+        "export": "not_downloaded",
+        "implementation": "not_registered"
+      }
+    },
+    {
+      "id": "fonts.inter.extraBoldItalic",
+      "name": "Inter Extra Bold Italic",
+      "category": "font",
+      "batch": "inter_static_proposal",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "528:3994",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=528-3994",
+        "representativeStyleId": "S:1ed4c18bdcb3337275443f10c4ecd5c1f0407b23,",
+        "observedStyleCount": 1
+      },
+      "face": {
+        "family": "Inter",
+        "name": "Extra Bold Italic",
+        "weight": 800,
+        "style": "italic",
+        "figmaAxes": {
+          "wght": 800,
+          "slnt": -10
+        },
+        "hasGeneratedDartStyles": false
+      },
+      "delivery": {
+        "format": "ttf",
+        "path": "assets/fonts/inter/Inter-ExtraBoldItalic.ttf",
+        "flutterReference": "Inter"
+      },
+      "consumingWidgets": [],
+      "status": {
+        "verification": "figma_spec_verified",
+        "approval": "pending",
+        "export": "not_downloaded",
+        "implementation": "not_registered"
+      }
+    },
+    {
+      "id": "illustrations.onboardingFirstArt",
+      "name": "Onboarding First · Vector",
+      "category": "illustration",
+      "batch": "onboarding_entry",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "514:26677",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=514-26677",
+        "width": 360,
+        "height": 532
+      },
+      "delivery": {
+        "format": "png",
+        "path": "assets/illustrations/onboarding_first_art.png",
+        "flutterReference": "BaterikuAssets.onboardingFirstArt",
+        "exportedFromNodeId": "514:26677",
+        "sizeBytes": 6634,
+        "exportMethod": "Figma node.exportAsync PNG (transparent artwork-only export)"
+      },
+      "consumingWidgets": [
+        {
+          "widget": "OnboardingWalkthroughScreen",
+          "figmaInstanceId": "514:26677"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "illustrations.onboardingSecondGlow",
+      "name": "Onboarding Second · Foreground Vectors",
+      "category": "illustration",
+      "batch": "onboarding_entry",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "514:26723",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=514-26723",
+        "width": 360,
+        "height": 800,
+        "nodeBounds": {
+          "width": 349,
+          "height": 311
+        },
+        "measurement": "Figma raster export render bounds including effects, rounded to pixels"
+      },
+      "delivery": {
+        "format": "png",
+        "path": "assets/illustrations/onboarding_second_glow.png",
+        "flutterReference": "BaterikuAssets.onboardingSecondGlow",
+        "exportedFromNodeId": "514:26723",
+        "sizeBytes": 344833,
+        "exportMethod": "Figma node.exportAsync PNG (transparent artwork-only export)"
+      },
+      "consumingWidgets": [
+        {
+          "widget": "OnboardingWalkthroughScreen",
+          "figmaInstanceId": "514:26723"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "illustrations.onboardingSecondArt",
+      "name": "Onboarding Second · Content",
+      "category": "illustration",
+      "batch": "onboarding_entry",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "514:26728",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=514-26728",
+        "width": 360,
+        "height": 510,
+        "nodeBounds": {
+          "width": 360,
+          "height": 498
+        },
+        "measurement": "Figma raster export render bounds including effects, rounded to pixels",
+        "relatedNodeIds": [
+          "514:26734",
+          "514:26739"
+        ]
+      },
+      "delivery": {
+        "format": "png",
+        "path": "assets/illustrations/onboarding_second_art.png",
+        "flutterReference": "BaterikuAssets.onboardingSecondArt",
+        "exportedFromNodeId": "514:26728",
+        "sizeBytes": 153646,
+        "exportMethod": "Figma node.exportAsync PNG (transparent artwork-only export)"
+      },
+      "consumingWidgets": [
+        {
+          "widget": "OnboardingWalkthroughScreen",
+          "figmaInstanceId": "514:26728"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "illustrations.onboardingThirdGlow",
+      "name": "Onboarding Third · Foreground Vectors",
+      "category": "illustration",
+      "batch": "onboarding_entry",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "514:26693",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=514-26693",
+        "width": 360,
+        "height": 511,
+        "nodeBounds": {
+          "width": 349,
+          "height": 311
+        },
+        "measurement": "Figma raster export render bounds including effects, rounded to pixels"
+      },
+      "delivery": {
+        "format": "png",
+        "path": "assets/illustrations/onboarding_third_glow.png",
+        "flutterReference": "BaterikuAssets.onboardingThirdGlow",
+        "exportedFromNodeId": "514:26693",
+        "sizeBytes": 278339,
+        "exportMethod": "Figma node.exportAsync PNG (transparent artwork-only export)"
+      },
+      "consumingWidgets": [
+        {
+          "widget": "OnboardingWalkthroughScreen",
+          "figmaInstanceId": "514:26693"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "illustrations.onboardingThirdArt",
+      "name": "Onboarding Third · Content",
+      "category": "illustration",
+      "batch": "onboarding_entry",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "514:26709",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=514-26709",
+        "width": 328,
+        "height": 414,
+        "relatedNodeIds": [
+          "514:26716",
+          "514:26715",
+          "514:26721"
+        ]
+      },
+      "delivery": {
+        "format": "png",
+        "path": "assets/illustrations/onboarding_third_art.png",
+        "flutterReference": "BaterikuAssets.onboardingThirdArt",
+        "exportedFromNodeId": "514:26709",
+        "sizeBytes": 172358,
+        "exportMethod": "Figma node.exportAsync PNG (transparent artwork-only export)"
+      },
+      "consumingWidgets": [
+        {
+          "widget": "OnboardingWalkthroughScreen",
+          "figmaInstanceId": "514:26709"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "illustrations.onboardingWelcomeHero",
+      "name": "Wide Welcome · Onboarding illustration",
+      "category": "illustration",
+      "batch": "onboarding_entry",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "1443:2663",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=1443-2663",
+        "width": 360,
+        "height": 360
+      },
+      "delivery": {
+        "format": "png",
+        "path": "assets/illustrations/onboarding_welcome_hero.png",
+        "flutterReference": "BaterikuAssets.onboardingWelcomeHero",
+        "exportedFromNodeId": "1443:2663",
+        "sizeBytes": 192562,
+        "exportMethod": "Figma node.exportAsync PNG (transparent artwork-only export)"
+      },
+      "consumingWidgets": [
+        {
+          "widget": "OnboardingWelcomeScreen",
+          "figmaInstanceId": "1443:2663"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      }
+    },
+    {
+      "id": "icons.onboardingThumb",
+      "name": "Icon_System_Thumb · Style=Filled, Variant=Up Classic",
+      "category": "icon",
+      "batch": "onboarding_entry",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "514:23129",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=514-23129",
+        "width": 24,
+        "height": 24,
+        "relatedNodeIds": [
+          "514:26739"
+        ]
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/onboarding_thumb.svg",
+        "flutterReference": "BaterikuAssets.onboardingThumb",
+        "exportedFromNodeId": "514:23129",
+        "sizeBytes": 1063
+      },
+      "consumingWidgets": [
+        {
+          "widget": "OnboardingWalkthroughScreen",
+          "figmaInstanceId": "514:26739"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      },
+      "note": "Full master artwork. The walkthrough uses the original combined artwork; separate decorative master is available for future approved use."
+    },
+    {
+      "id": "icons.onboardingCalendar",
+      "name": "Icon_Business_Calendar_Schedule · Style=Filled, Variant=Month",
+      "category": "icon",
+      "batch": "onboarding_entry",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "514:23123",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=514-23123",
+        "width": 24,
+        "height": 24,
+        "relatedNodeIds": [
+          "514:26715"
+        ]
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/onboarding_calendar.svg",
+        "flutterReference": "BaterikuAssets.onboardingCalendar",
+        "exportedFromNodeId": "514:23123",
+        "sizeBytes": 2669
+      },
+      "consumingWidgets": [
+        {
+          "widget": "OnboardingWalkthroughScreen",
+          "figmaInstanceId": "514:26715"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      },
+      "note": "Full master artwork. The walkthrough uses the original combined artwork; separate decorative master is available for future approved use."
+    },
+    {
+      "id": "icons.onboardingCar",
+      "name": "Icon_Transport_Car · Style=Filled, Variant=Default",
+      "category": "icon",
+      "batch": "onboarding_entry",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "514:23126",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=514-23126",
+        "width": 24,
+        "height": 24,
+        "relatedNodeIds": [
+          "514:26721"
+        ]
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/onboarding_car.svg",
+        "flutterReference": "BaterikuAssets.onboardingCar",
+        "exportedFromNodeId": "514:23126",
+        "sizeBytes": 3336
+      },
+      "consumingWidgets": [
+        {
+          "widget": "OnboardingWalkthroughScreen",
+          "figmaInstanceId": "514:26721"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      },
+      "note": "Full master artwork. The walkthrough uses the original combined artwork; separate decorative master is available for future approved use."
+    },
+    {
+      "id": "icons.malaysiaFlag",
+      "name": "Negeri=Malaysia, Type=Rectangle",
+      "category": "icon",
+      "batch": "onboarding_entry",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "514:23686",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=514-23686",
+        "width": 24,
+        "height": 16,
+        "relatedNodeIds": [
+          "660:2959"
+        ]
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/malaysia_flag.svg",
+        "flutterReference": "BaterikuAssets.malaysiaFlag",
+        "exportedFromNodeId": "514:23686",
+        "sizeBytes": 1620
+      },
+      "consumingWidgets": [
+        {
+          "widget": "OnboardingPhoneScreen",
+          "figmaInstanceId": "660:2959"
+        },
+        {
+          "widget": "OnboardingPhoneScreen",
+          "figmaInstanceId": "660:3156"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      },
+      "note": "Approved original Malaysia flag master reused by sign-up and sign-in phone entry. Production supported-country catalogue remains open."
+    },
+    {
+      "id": "illustrations.homeBatteryPurchase",
+      "name": "Home · batteryPurchase",
+      "category": "illustration",
+      "batch": "home_dashboard",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "386:2153",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=386-2153",
+        "width": 44,
+        "height": 44,
+        "renderWidth": 44,
+        "renderHeight": 44
+      },
+      "delivery": {
+        "format": "png",
+        "path": "assets/illustrations/home_battery_purchase.png",
+        "flutterReference": "BaterikuAssets.homeBatteryPurchase",
+        "exportedFromNodeId": "386:2153",
+        "sizeBytes": 14778,
+        "exportMethod": "Figma node.exportAsync PNG 3x, original isolated artwork",
+        "pixelWidth": 132,
+        "pixelHeight": 132,
+        "exportScale": 3
+      },
+      "consumingWidgets": [
+        {
+          "widget": "HomeServiceGrid",
+          "figmaInstanceId": "386:2153"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      },
+      "note": "Original approved Home artwork only. 44 px clipped well. Service availability is a separate owner decision."
+    },
+    {
+      "id": "illustrations.homeJumpstart",
+      "name": "Home · jumpstart",
+      "category": "illustration",
+      "batch": "home_dashboard",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "386:2157",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=386-2157",
+        "width": 44,
+        "height": 44,
+        "renderWidth": 44,
+        "renderHeight": 44
+      },
+      "delivery": {
+        "format": "png",
+        "path": "assets/illustrations/home_jumpstart.png",
+        "flutterReference": "BaterikuAssets.homeJumpstart",
+        "exportedFromNodeId": "386:2157",
+        "sizeBytes": 15724,
+        "exportMethod": "Figma node.exportAsync PNG 3x, original isolated artwork",
+        "pixelWidth": 132,
+        "pixelHeight": 132,
+        "exportScale": 3
+      },
+      "consumingWidgets": [
+        {
+          "widget": "HomeServiceGrid",
+          "figmaInstanceId": "386:2157"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      },
+      "note": "Original approved Home artwork only. 44 px clipped well. Service availability is a separate owner decision."
+    },
+    {
+      "id": "illustrations.homeFuelTopUp",
+      "name": "Home · fuelTopUp",
+      "category": "illustration",
+      "batch": "home_dashboard",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "386:2161",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=386-2161",
+        "width": 44,
+        "height": 44,
+        "renderWidth": 44,
+        "renderHeight": 44
+      },
+      "delivery": {
+        "format": "png",
+        "path": "assets/illustrations/home_fuel_top_up.png",
+        "flutterReference": "BaterikuAssets.homeFuelTopUp",
+        "exportedFromNodeId": "386:2161",
+        "sizeBytes": 11167,
+        "exportMethod": "Figma node.exportAsync PNG 3x, original isolated artwork",
+        "pixelWidth": 132,
+        "pixelHeight": 132,
+        "exportScale": 3
+      },
+      "consumingWidgets": [
+        {
+          "widget": "HomeServiceGrid",
+          "figmaInstanceId": "386:2161"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      },
+      "note": "Original approved Home artwork only. 44 px clipped well. Service availability is a separate owner decision."
+    },
+    {
+      "id": "illustrations.homeTyreAssistance",
+      "name": "Home · tyreAssistance",
+      "category": "illustration",
+      "batch": "home_dashboard",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "386:2166",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=386-2166",
+        "width": 44,
+        "height": 44,
+        "renderWidth": 44,
+        "renderHeight": 44
+      },
+      "delivery": {
+        "format": "png",
+        "path": "assets/illustrations/home_tyre_assistance.png",
+        "flutterReference": "BaterikuAssets.homeTyreAssistance",
+        "exportedFromNodeId": "386:2166",
+        "sizeBytes": 15472,
+        "exportMethod": "Figma node.exportAsync PNG 3x, original isolated artwork",
+        "pixelWidth": 132,
+        "pixelHeight": 132,
+        "exportScale": 3
+      },
+      "consumingWidgets": [
+        {
+          "widget": "HomeServiceGrid",
+          "figmaInstanceId": "386:2166"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      },
+      "note": "Original approved Home artwork only. 44 px clipped well. Service availability is a separate owner decision."
+    },
+    {
+      "id": "illustrations.homeTowing",
+      "name": "Home · towing",
+      "category": "illustration",
+      "batch": "home_dashboard",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "386:2170",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=386-2170",
+        "width": 44,
+        "height": 44,
+        "renderWidth": 44,
+        "renderHeight": 44
+      },
+      "delivery": {
+        "format": "png",
+        "path": "assets/illustrations/home_towing.png",
+        "flutterReference": "BaterikuAssets.homeTowing",
+        "exportedFromNodeId": "386:2170",
+        "sizeBytes": 14087,
+        "exportMethod": "Figma node.exportAsync PNG 3x, original isolated artwork",
+        "pixelWidth": 132,
+        "pixelHeight": 132,
+        "exportScale": 3
+      },
+      "consumingWidgets": [
+        {
+          "widget": "HomeServiceGrid",
+          "figmaInstanceId": "386:2170"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      },
+      "note": "Original approved Home artwork only. 44 px clipped well. Service availability is a separate owner decision."
+    },
+    {
+      "id": "illustrations.homeCarLocksmith",
+      "name": "Home · carLocksmith",
+      "category": "illustration",
+      "batch": "home_dashboard",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "386:2174",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=386-2174",
+        "width": 44,
+        "height": 44,
+        "renderWidth": 44,
+        "renderHeight": 44
+      },
+      "delivery": {
+        "format": "png",
+        "path": "assets/illustrations/home_car_locksmith.png",
+        "flutterReference": "BaterikuAssets.homeCarLocksmith",
+        "exportedFromNodeId": "386:2174",
+        "sizeBytes": 13494,
+        "exportMethod": "Figma node.exportAsync PNG 3x, original isolated artwork",
+        "pixelWidth": 132,
+        "pixelHeight": 132,
+        "exportScale": 3
+      },
+      "consumingWidgets": [
+        {
+          "widget": "HomeServiceGrid",
+          "figmaInstanceId": "386:2174"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      },
+      "note": "Original approved Home artwork only. 44 px clipped well. Service availability is a separate owner decision."
+    },
+    {
+      "id": "illustrations.homePeriodicalService",
+      "name": "Home · periodicalService",
+      "category": "illustration",
+      "batch": "home_dashboard",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "386:2188",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=386-2188",
+        "width": 44,
+        "height": 44,
+        "renderWidth": 50,
+        "renderHeight": 50
+      },
+      "delivery": {
+        "format": "png",
+        "path": "assets/illustrations/home_periodical_service.png",
+        "flutterReference": "BaterikuAssets.homePeriodicalService",
+        "exportedFromNodeId": "386:2188",
+        "sizeBytes": 16763,
+        "exportMethod": "Figma node.exportAsync PNG 3x, original isolated artwork",
+        "pixelWidth": 150,
+        "pixelHeight": 150,
+        "exportScale": 3
+      },
+      "consumingWidgets": [
+        {
+          "widget": "HomeServiceGrid",
+          "figmaInstanceId": "386:2188"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      },
+      "note": "Original approved Home artwork only. 50 px centered render bounds around the 44 px source frame; preserve overflow. Service availability is a separate owner decision."
+    },
+    {
+      "id": "illustrations.homeAircondService",
+      "name": "Home · aircondService",
+      "category": "illustration",
+      "batch": "home_dashboard",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "386:2193",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=386-2193",
+        "width": 44,
+        "height": 44,
+        "renderWidth": 50,
+        "renderHeight": 50
+      },
+      "delivery": {
+        "format": "png",
+        "path": "assets/illustrations/home_aircond_service.png",
+        "flutterReference": "BaterikuAssets.homeAircondService",
+        "exportedFromNodeId": "386:2193",
+        "sizeBytes": 16207,
+        "exportMethod": "Figma node.exportAsync PNG 3x, original isolated artwork",
+        "pixelWidth": 150,
+        "pixelHeight": 150,
+        "exportScale": 3
+      },
+      "consumingWidgets": [
+        {
+          "widget": "HomeServiceGrid",
+          "figmaInstanceId": "386:2193"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      },
+      "note": "Original approved Home artwork only. 50 px centered render bounds around the 44 px source frame; preserve overflow. Service availability is a separate owner decision."
+    },
+    {
+      "id": "illustrations.homeEngineLightOn",
+      "name": "Home · engineLightOn",
+      "category": "illustration",
+      "batch": "home_dashboard",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "386:2198",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=386-2198",
+        "width": 44,
+        "height": 44,
+        "renderWidth": 50,
+        "renderHeight": 50
+      },
+      "delivery": {
+        "format": "png",
+        "path": "assets/illustrations/home_engine_light_on.png",
+        "flutterReference": "BaterikuAssets.homeEngineLightOn",
+        "exportedFromNodeId": "386:2198",
+        "sizeBytes": 14881,
+        "exportMethod": "Figma node.exportAsync PNG 3x, original isolated artwork",
+        "pixelWidth": 150,
+        "pixelHeight": 150,
+        "exportScale": 3
+      },
+      "consumingWidgets": [
+        {
+          "widget": "HomeServiceGrid",
+          "figmaInstanceId": "386:2198"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      },
+      "note": "Original approved Home artwork only. 50 px centered render bounds around the 44 px source frame; preserve overflow. Service availability is a separate owner decision."
+    },
+    {
+      "id": "illustrations.homeLeakingProblem",
+      "name": "Home · leakingProblem",
+      "category": "illustration",
+      "batch": "home_dashboard",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "386:2205",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=386-2205",
+        "width": 44,
+        "height": 44,
+        "renderWidth": 50,
+        "renderHeight": 50
+      },
+      "delivery": {
+        "format": "png",
+        "path": "assets/illustrations/home_leaking_problem.png",
+        "flutterReference": "BaterikuAssets.homeLeakingProblem",
+        "exportedFromNodeId": "386:2205",
+        "sizeBytes": 14935,
+        "exportMethod": "Figma node.exportAsync PNG 3x, original isolated artwork",
+        "pixelWidth": 150,
+        "pixelHeight": 150,
+        "exportScale": 3
+      },
+      "consumingWidgets": [
+        {
+          "widget": "HomeServiceGrid",
+          "figmaInstanceId": "386:2205"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      },
+      "note": "Original approved Home artwork only. 50 px centered render bounds around the 44 px source frame; preserve overflow. Service availability is a separate owner decision."
+    },
+    {
+      "id": "illustrations.homeAircondNotCool",
+      "name": "Home · aircondNotCool",
+      "category": "illustration",
+      "batch": "home_dashboard",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "386:2210",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=386-2210",
+        "width": 44,
+        "height": 44,
+        "renderWidth": 50,
+        "renderHeight": 50
+      },
+      "delivery": {
+        "format": "png",
+        "path": "assets/illustrations/home_aircond_not_cool.png",
+        "flutterReference": "BaterikuAssets.homeAircondNotCool",
+        "exportedFromNodeId": "386:2210",
+        "sizeBytes": 16593,
+        "exportMethod": "Figma node.exportAsync PNG 3x, original isolated artwork",
+        "pixelWidth": 150,
+        "pixelHeight": 150,
+        "exportScale": 3
+      },
+      "consumingWidgets": [
+        {
+          "widget": "HomeServiceGrid",
+          "figmaInstanceId": "386:2210"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      },
+      "note": "Original approved Home artwork only. 50 px centered render bounds around the 44 px source frame; preserve overflow. Service availability is a separate owner decision."
+    },
+    {
+      "id": "illustrations.homeUnknownProblem",
+      "name": "Home · unknownProblem",
+      "category": "illustration",
+      "batch": "home_dashboard",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "386:2215",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=386-2215",
+        "width": 44,
+        "height": 44,
+        "renderWidth": 50,
+        "renderHeight": 50
+      },
+      "delivery": {
+        "format": "png",
+        "path": "assets/illustrations/home_unknown_problem.png",
+        "flutterReference": "BaterikuAssets.homeUnknownProblem",
+        "exportedFromNodeId": "386:2215",
+        "sizeBytes": 12945,
+        "exportMethod": "Figma node.exportAsync PNG 3x, original isolated artwork",
+        "pixelWidth": 150,
+        "pixelHeight": 150,
+        "exportScale": 3
+      },
+      "consumingWidgets": [
+        {
+          "widget": "HomeServiceGrid",
+          "figmaInstanceId": "386:2215"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      },
+      "note": "Original approved Home artwork only. 50 px centered render bounds around the 44 px source frame; preserve overflow. Service availability is a separate owner decision."
+    },
+    {
+      "id": "illustrations.homeParking",
+      "name": "Home · parking",
+      "category": "illustration",
+      "batch": "home_dashboard",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "458:2093",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=458-2093",
+        "width": 36,
+        "height": 36,
+        "renderWidth": 50,
+        "renderHeight": 50
+      },
+      "delivery": {
+        "format": "png",
+        "path": "assets/illustrations/home_parking.png",
+        "flutterReference": "BaterikuAssets.homeParking",
+        "exportedFromNodeId": "458:2093",
+        "sizeBytes": 17448,
+        "exportMethod": "Figma node.exportAsync PNG 3x, original isolated artwork",
+        "pixelWidth": 150,
+        "pixelHeight": 150,
+        "exportScale": 3
+      },
+      "consumingWidgets": [
+        {
+          "widget": "HomeServiceGrid",
+          "figmaInstanceId": "458:2093"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      },
+      "note": "Original approved Home artwork only. 50 px centered render bounds around the 36 px source frame; preserve overflow. Service availability is a separate owner decision."
+    },
+    {
+      "id": "illustrations.homeInsurance",
+      "name": "Home · insurance",
+      "category": "illustration",
+      "batch": "home_dashboard",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "458:2118",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=458-2118",
+        "width": 36,
+        "height": 36,
+        "renderWidth": 50,
+        "renderHeight": 50
+      },
+      "delivery": {
+        "format": "png",
+        "path": "assets/illustrations/home_insurance.png",
+        "flutterReference": "BaterikuAssets.homeInsurance",
+        "exportedFromNodeId": "458:2118",
+        "sizeBytes": 25634,
+        "exportMethod": "Figma node.exportAsync PNG 3x, original isolated artwork",
+        "pixelWidth": 150,
+        "pixelHeight": 150,
+        "exportScale": 3
+      },
+      "consumingWidgets": [
+        {
+          "widget": "HomeServiceGrid",
+          "figmaInstanceId": "458:2118"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      },
+      "note": "Original approved Home artwork only. 50 px centered render bounds around the 36 px source frame; preserve overflow. Service availability is a separate owner decision."
+    },
+    {
+      "id": "illustrations.homeTngTopUp",
+      "name": "Home · tngTopUp",
+      "category": "illustration",
+      "batch": "home_dashboard",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "458:2125",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=458-2125",
+        "width": 36,
+        "height": 36,
+        "renderWidth": 50,
+        "renderHeight": 50
+      },
+      "delivery": {
+        "format": "png",
+        "path": "assets/illustrations/home_tng_top_up.png",
+        "flutterReference": "BaterikuAssets.homeTngTopUp",
+        "exportedFromNodeId": "458:2125",
+        "sizeBytes": 15476,
+        "exportMethod": "Figma node.exportAsync PNG 3x, original isolated artwork",
+        "pixelWidth": 150,
+        "pixelHeight": 150,
+        "exportScale": 3
+      },
+      "consumingWidgets": [
+        {
+          "widget": "HomeServiceGrid",
+          "figmaInstanceId": "458:2125"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      },
+      "note": "Original approved Home artwork only. 50 px centered render bounds around the 36 px source frame; preserve overflow. Service availability is a separate owner decision."
+    },
+    {
+      "id": "illustrations.homeWoksopLogo",
+      "name": "Woksop by BPLAZ logo · Homepage",
+      "category": "illustration",
+      "batch": "home_discovery",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "505:21786",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=505-21786",
+        "width": 84,
+        "height": 24
+      },
+      "delivery": {
+        "format": "png",
+        "path": "assets/illustrations/home_woksop_logo.png",
+        "flutterReference": "BaterikuAssets.homeWoksopLogo",
+        "exportedFromNodeId": "505:21786",
+        "sizeBytes": 3004,
+        "exportMethod": "Figma MCP isolated source-node PNG at original bounds",
+        "pixelWidth": 84,
+        "pixelHeight": 24,
+        "exportScale": 1
+      },
+      "consumingWidgets": [
+        {
+          "widget": "HomePartnerCarousel",
+          "figmaInstanceId": "I829:3154;505:21786"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      },
+      "note": "Original 84 × 24 raster wordmark; latest H01 instance crops it to 84 × 18 and renders by Bateriku attribution from node 1652:7958. Validated fixture destinations only."
+    },
+    {
+      "id": "illustrations.homeBheroWordmark",
+      "name": "BHero Homepage bhero wordmark",
+      "category": "illustration",
+      "batch": "home_discovery",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "I1650:39119;19:23182",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=I1650-39119%3B19-23182",
+        "width": 110.2177734375,
+        "height": 11.4638671875
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/illustrations/home_bhero_wordmark.svg",
+        "flutterReference": "BaterikuAssets.homeBheroWordmark",
+        "exportedFromNodeId": "I1650:39119;19:23182",
+        "sizeBytes": 5807,
+        "exportMethod": "Figma design context original isolated SVG vector"
+      },
+      "consumingWidgets": [
+        {
+          "widget": "HomePartnerCarousel",
+          "figmaInstanceId": "I829:3154;1650:39119;19:23182"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      },
+      "note": "Original verified banner-instance artwork; preserves the local dark wordmark override within its 131 × 17.3019 px frame. The whole-instance export included a canvas background. Use the original unmodified constituent vectors at the verified layer positions."
+    },
+    {
+      "id": "illustrations.homeBheroMarkBackground",
+      "name": "BHero Homepage bhero mark background",
+      "category": "illustration",
+      "batch": "home_discovery",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "I1650:39119;19:23196",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=I1650-39119%3B19-23196",
+        "width": 17.30188751220703,
+        "height": 17.3018856048584
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/illustrations/home_bhero_mark_background.svg",
+        "flutterReference": "BaterikuAssets.homeBheroMarkBackground",
+        "exportedFromNodeId": "I1650:39119;19:23196",
+        "sizeBytes": 428,
+        "exportMethod": "Figma design context original isolated SVG vector"
+      },
+      "consumingWidgets": [
+        {
+          "widget": "HomePartnerCarousel",
+          "figmaInstanceId": "I829:3154;1650:39119;19:23196"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      },
+      "note": "Original verified banner-instance artwork; preserves the local dark wordmark override within its 131 × 17.3019 px frame. The whole-instance export included a canvas background. Use the original unmodified constituent vectors at the verified layer positions."
+    },
+    {
+      "id": "illustrations.homeBheroMarkForeground",
+      "name": "BHero Homepage bhero mark foreground",
+      "category": "illustration",
+      "batch": "home_discovery",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "I1650:39119;19:23197",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=I1650-39119%3B19-23197",
+        "width": 8.448593139648438,
+        "height": 11.241631507873535
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/illustrations/home_bhero_mark_foreground.svg",
+        "flutterReference": "BaterikuAssets.homeBheroMarkForeground",
+        "exportedFromNodeId": "I1650:39119;19:23197",
+        "sizeBytes": 432,
+        "exportMethod": "Figma design context original isolated SVG vector"
+      },
+      "consumingWidgets": [
+        {
+          "widget": "HomePartnerCarousel",
+          "figmaInstanceId": "I829:3154;1650:39119;19:23197"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      },
+      "note": "Original verified banner-instance artwork; preserves the local dark wordmark override within its 131 × 17.3019 px frame. The whole-instance export included a canvas background. Use the original unmodified constituent vectors at the verified layer positions."
+    },
+    {
+      "id": "illustrations.homeGarageReference",
+      "name": "Garage detail · shared Figma photo reference",
+      "category": "illustration",
+      "batch": "home_discovery",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "285:4323",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=285-4323",
+        "width": 328,
+        "height": 120
+      },
+      "delivery": {
+        "format": "png",
+        "path": "assets/illustrations/home_garage_reference.png",
+        "flutterReference": "BaterikuAssets.homeGarageReference",
+        "exportedFromNodeId": "285:4323",
+        "sizeBytes": 64669,
+        "exportMethod": "Figma MCP isolated source-node PNG at original bounds",
+        "pixelWidth": 328,
+        "pixelHeight": 120,
+        "exportScale": 1
+      },
+      "consumingWidgets": [
+        {
+          "widget": "HomeDiscoverySection",
+          "figmaInstanceId": "285:4323"
+        },
+        {
+          "widget": "HomeDiscoverySection",
+          "figmaInstanceId": "285:4358"
+        },
+        {
+          "widget": "HomeDiscoverySection",
+          "figmaInstanceId": "285:4393"
+        },
+        {
+          "widget": "HomeDiscoverySection",
+          "figmaInstanceId": "285:4428"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      },
+      "note": "Byte-identical original F13–F16 artwork, delivered once. Fixture photo reference only, production branch imagery/directory requires owner approval."
+    },
+    {
+      "id": "icons.homeNotificationTyre",
+      "name": "Home notification tyre vector",
+      "category": "icon",
+      "batch": "home_discovery",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "476:1702",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=476-1702",
+        "width": 22,
+        "height": 22
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/home_notification_tyre.svg",
+        "flutterReference": "BaterikuAssets.homeNotificationTyre",
+        "exportedFromNodeId": "476:1702",
+        "sizeBytes": 930,
+        "exportMethod": "Figma node.exportAsync SVG original vector"
+      },
+      "consumingWidgets": [
+        {
+          "widget": "HomeNotificationsPreview",
+          "figmaInstanceId": "476:1702"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      },
+      "note": "Original tyre outline from Home N01 supporting inbox fixture."
+    },
+    {
+      "id": "illustrations.garageS70Photo",
+      "name": "garage s70 photo",
+      "category": "illustration",
+      "batch": "my_garage",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "402:14174",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=402-14174",
+        "width": 124,
+        "height": 83
+      },
+      "delivery": {
+        "format": "png",
+        "path": "assets/illustrations/garage_s70_photo.png",
+        "flutterReference": "BaterikuAssets.garageS70Photo",
+        "exportedFromNodeId": "402:14174",
+        "sizeBytes": 23304,
+        "exportMethod": "Figma MCP isolated source-node PNG",
+        "pixelWidth": 122,
+        "pixelHeight": 78,
+        "exportScale": 1
+      },
+      "consumingWidgets": [
+        {
+          "widget": "GaragePhoto",
+          "figmaInstanceId": "402:14174"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      },
+      "note": "Original source image as clipped in the approved 122 × 78 vehicle card; matching design fixture only."
+    },
+    {
+      "id": "illustrations.garageEmasPhoto",
+      "name": "garage emas photo",
+      "category": "illustration",
+      "batch": "my_garage",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "402:14178",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=402-14178",
+        "width": 126,
+        "height": 84
+      },
+      "delivery": {
+        "format": "png",
+        "path": "assets/illustrations/garage_emas_photo.png",
+        "flutterReference": "BaterikuAssets.garageEmasPhoto",
+        "exportedFromNodeId": "402:14178",
+        "sizeBytes": 20549,
+        "exportMethod": "Figma MCP isolated source-node PNG",
+        "pixelWidth": 122,
+        "pixelHeight": 78,
+        "exportScale": 1
+      },
+      "consumingWidgets": [
+        {
+          "widget": "GaragePhoto",
+          "figmaInstanceId": "402:14178"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      },
+      "note": "Original source image as clipped in the approved 122 × 78 vehicle card; matching design fixture only."
+    },
+    {
+      "id": "illustrations.garageS70Hero",
+      "name": "garage s70 hero",
+      "category": "illustration",
+      "batch": "my_garage",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "612:4964",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=612-4964",
+        "width": 300,
+        "height": 138
+      },
+      "delivery": {
+        "format": "png",
+        "path": "assets/illustrations/garage_s70_hero.png",
+        "flutterReference": "BaterikuAssets.garageS70Hero",
+        "exportedFromNodeId": "612:4964",
+        "sizeBytes": 90199,
+        "exportMethod": "Figma MCP isolated source-node PNG",
+        "pixelWidth": 300,
+        "pixelHeight": 138,
+        "exportScale": 1
+      },
+      "consumingWidgets": [
+        {
+          "widget": "GaragePhoto",
+          "figmaInstanceId": "612:4964"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      },
+      "note": "Original My Garage source artwork for matching deterministic vehicle fixture only."
+    },
+    {
+      "id": "icons.garageEditIcon",
+      "name": "Garage edit pencil",
+      "category": "icon",
+      "batch": "my_garage",
+      "source": {
+        "fileKey": "VDk8lWL37x9DO2ppwDt9IC",
+        "nodeId": "405:3987",
+        "url": "https://www.figma.com/design/VDk8lWL37x9DO2ppwDt9IC/CA-Phase-3?node-id=405-3987",
+        "width": 19,
+        "height": 19
+      },
+      "delivery": {
+        "format": "svg",
+        "path": "assets/icons/garage_edit.svg",
+        "flutterReference": "BaterikuAssets.garageEditIcon",
+        "exportedFromNodeId": "405:3987",
+        "sizeBytes": 713,
+        "exportMethod": "Figma design context original SVG"
+      },
+      "consumingWidgets": [
+        {
+          "widget": "GarageFlow",
+          "figmaInstanceId": "I396:4080;405:3987"
+        }
+      ],
+      "status": {
+        "verification": "figma_source_verified",
+        "approval": "approved",
+        "export": "exported",
+        "implementation": "registered"
+      },
+      "note": "Original 19px edit glyph. Source 40px well has a 48px interaction target."
+    }
+  ]
+}
